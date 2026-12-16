@@ -1,27 +1,44 @@
-# E-Commerce Sales Analysis
+# 🛒 E-Commerce Sales Analysis
 
-## Overview
-This project analyzes e-commerce sales data to understand sales performance, customer behavior, and product trends. The goal is to find insights that can help improve business decisions.
+An end-to-end data analysis project on **1,000 e-commerce orders (June 2024 – June 2026)**. It covers a data-quality audit, cleaning, business KPIs, product, region and monthly analysis, and RFM customer segmentation.
 
-## Dataset
-- **Source:** [Kaggle / company data / other]
-- **Size:** [number of rows and columns]
-- **Key columns:** [Order ID, Order Date, Product, Category, Quantity, Price, Customer, Region, etc.]
+**Tools:** Python · pandas · NumPy · Matplotlib · Seaborn · Jupyter Notebook
 
-## Tools Used
-- [Python (Pandas, NumPy, Matplotlib, Seaborn) / Excel / SQL / Power BI / Tableau]
+---
 
-## Analysis Performed
-- Data cleaning (handling missing values and duplicates)
-- Total sales and revenue analysis
-- Monthly and yearly sales trends
-- Best-selling products and categories
-- Sales by region or customer segment
-- [Add anything else you did]
+## 📌 Project Objectives
 
-## Key Insights
-- [Example: Sales peaked in November and December]
-- [Example: Category X generated the highest revenue]
-- [Example: Region Y had the most customers]
+- Check the quality of the raw data and decide which fields can be trusted
+- Clean and prepare the data for analysis
+- Measure overall business performance (sales, profit, margin, average order value)
+- Find the best-performing categories, products, regions and months
+- Segment customers with RFM (Recency, Frequency, Monetary) analysis
+- Turn the findings into practical business recommendations
 
-## Project Structure
+---
+
+## 📂 Project Structure
+
+```
+E-Commerce-Sales-Analysis/
+├── data/
+│   ├── raw/          ecommerce_dataset_1000_rows.csv   (original, untouched)
+│   └── processed/    cleaned_ecommerce_data.csv, rfm_customer_analysis.csv
+├── notebooks/        01_ecommerce_sales_analysis.ipynb
+├── reports/
+│   └── figures/      8 saved charts (PNG)
+├── requirements.txt
+├── .gitignore
+└── README.md
+```
+
+---
+
+## 🗂️ Dataset
+
+| Item | Details |
+|---|---|
+| Size | 1,000 orders, 244 unique customers |
+| Period | June 2024 – June 2026 |
+| Key columns | Order ID, Order Date, Customer ID, Product Name, Category, Quantity, Unit Price, Sales, Profit, Payment Method, Region |
+| Categories | Clothing, Electronics, Footwear, Home |
