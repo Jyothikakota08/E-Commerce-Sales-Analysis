@@ -1,0 +1,1001 @@
+Order ID,Order Date,Customer ID,Customer Name,Age,Gender,City,State,Product ID,Product Name,Category,Quantity,Unit Price,Sales,Profit,Payment Method,Region
+ORD00001,2025-02-04,CUST0054,William White,50,Male,Mumbai,Telangana,P671,Bottle,Home,5,20623,103115,25380.02,Debit Card,West
+ORD00002,2024-11-08,CUST0081,John Johnston,27,Male,Bengaluru,Telangana,P446,Bottle,Home,4,47968,191872,34596.68,Debit Card,North
+ORD00003,2025-02-10,CUST0182,Loretta Jones,36,Male,Delhi,Maharashtra,P310,Lamp,Home,1,46655,46655,4927.97,Debit Card,South
+ORD00004,2025-05-07,CUST0223,Amanda Chen,27,Female,Mumbai,Tamil Nadu,P815,Keyboard,Electronics,2,8321,16642,3049.53,Cash on Delivery,South
+ORD00005,2025-07-23,CUST0147,Erik Gonzales,63,Female,Mumbai,Karnataka,P117,Bottle,Home,2,44139,88278,17927.83,UPI,West
+ORD00006,2024-11-07,CUST0061,Kimberly West,44,Male,Bengaluru,Maharashtra,P235,Jeans,Clothing,3,41357,124071,26437.05,Debit Card,South
+ORD00007,2025-04-25,CUST0052,Jonathan Peterson,40,Female,Hyderabad,Tamil Nadu,P756,Chair,Home,1,14629,14629,2532.09,Cash on Delivery,South
+ORD00008,2025-09-16,CUST0241,Vanessa Hodges,36,Female,Delhi,Tamil Nadu,P868,Sneakers,Footwear,4,28135,112540,20278.4,UPI,North
+ORD00009,2025-04-09,CUST0069,Lisa Parrish,19,Male,Mumbai,Delhi,P855,Jacket,Clothing,1,19268,19268,2829.39,Credit Card,West
+ORD00010,2026-03-28,CUST0133,Benjamin Jordan,65,Male,Chennai,Karnataka,P595,Jeans,Clothing,1,14719,14719,3151.55,UPI,West
+ORD00011,2024-09-03,CUST0060,Abigail Richardson,56,Male,Hyderabad,Delhi,P914,Table,Home,5,20683,103415,25063.48,Credit Card,East
+ORD00012,2026-04-28,CUST0193,Paula Torres,44,Female,Hyderabad,Maharashtra,P105,Keyboard,Electronics,1,44118,44118,8997.61,Debit Card,North
+ORD00013,2025-01-14,CUST0008,Brian Kelley,44,Female,Delhi,Maharashtra,P570,Shirt,Clothing,4,37395,149580,12547.91,Cash on Delivery,East
+ORD00014,2024-09-23,CUST0028,Kathleen Brown,53,Male,Hyderabad,Delhi,P920,T-Shirt,Clothing,2,44177,88354,17271.44,Debit Card,South
+ORD00015,2025-05-12,CUST0003,Samuel Miller,50,Female,Chennai,Tamil Nadu,P703,T-Shirt,Clothing,2,20900,41800,8670.79,Cash on Delivery,South
+ORD00016,2025-10-19,CUST0168,Peter Brooks,37,Male,Hyderabad,Telangana,P965,Jeans,Clothing,2,12342,24684,3212.86,Credit Card,West
+ORD00017,2025-09-19,CUST0031,Angela Stone,25,Female,Bengaluru,Telangana,P746,Table,Home,1,30880,30880,4303.01,UPI,South
+ORD00018,2025-04-17,CUST0232,Elaine Ford,25,Female,Mumbai,Maharashtra,P389,Jeans,Clothing,4,34408,137632,19177.26,UPI,West
+ORD00019,2025-02-28,CUST0023,Christine Jones,48,Male,Hyderabad,Telangana,P128,Sneakers,Footwear,5,205,1025,94.57,Debit Card,South
+ORD00020,2024-07-10,CUST0058,Ronald Brown,28,Female,Delhi,Tamil Nadu,P273,Chair,Home,5,29742,148710,24482.06,UPI,East
+ORD00021,2025-06-09,CUST0107,Zachary Hill,42,Male,Chennai,Delhi,P827,Shirt,Clothing,2,28095,56190,6137.95,UPI,West
+ORD00022,2025-04-12,CUST0212,Katelyn Frost,20,Female,Chennai,Tamil Nadu,P228,Shoes,Footwear,4,46778,187112,39086.94,UPI,West
+ORD00023,2026-06-14,CUST0080,Grant Rogers,54,Female,Chennai,Karnataka,P693,Monitor,Electronics,4,2741,10964,2703.15,UPI,West
+ORD00024,2025-08-03,CUST0007,Heidi Marshall,43,Male,Mumbai,Karnataka,P529,Sneakers,Footwear,5,38870,194350,28645.08,UPI,North
+ORD00025,2025-09-15,CUST0055,James Davis,28,Female,Delhi,Karnataka,P536,Monitor,Electronics,4,7403,29612,3390.09,Cash on Delivery,North
+ORD00026,2025-03-11,CUST0180,Brent Gonzalez,52,Male,Delhi,Maharashtra,P960,Bottle,Home,4,8773,35092,7805.05,UPI,North
+ORD00027,2024-08-09,CUST0110,Heather Mills MD,26,Male,Delhi,Maharashtra,P394,Bottle,Home,3,9527,28581,2063.74,UPI,North
+ORD00028,2026-06-13,CUST0002,Kelly Orozco,25,Female,Delhi,Maharashtra,P419,Keyboard,Electronics,4,21256,85024,8813.42,UPI,East
+ORD00029,2026-05-08,CUST0203,Dawn Owen,59,Female,Chennai,Telangana,P632,Monitor,Electronics,3,35519,106557,13940.05,Cash on Delivery,South
+ORD00030,2025-06-25,CUST0061,Emily Joseph,37,Male,Delhi,Telangana,P169,Shoes,Footwear,4,26520,106080,25657.98,Cash on Delivery,West
+ORD00031,2026-01-27,CUST0018,Melissa Gibbs,28,Female,Delhi,Karnataka,P746,Jeans,Clothing,3,12956,38868,8685.77,Debit Card,East
+ORD00032,2026-05-18,CUST0069,Joshua Morrison,55,Male,Mumbai,Delhi,P930,Sneakers,Footwear,2,17587,35174,4852.46,Credit Card,North
+ORD00033,2026-02-10,CUST0012,Jeffrey Sullivan,60,Male,Bengaluru,Karnataka,P382,Table,Home,3,15879,47637,6116.72,Cash on Delivery,West
+ORD00034,2025-12-18,CUST0208,Samantha Tucker,24,Female,Bengaluru,Telangana,P781,Sandals,Footwear,2,11067,22134,2989.31,Cash on Delivery,West
+ORD00035,2026-03-27,CUST0208,Heather Silva,25,Female,Chennai,Karnataka,P460,Lamp,Home,2,2519,5038,696.78,UPI,East
+ORD00036,2024-12-14,CUST0202,Catherine Ruiz,49,Female,Hyderabad,Tamil Nadu,P349,Sandals,Footwear,5,32144,160720,37952.17,Cash on Delivery,East
+ORD00037,2025-03-06,CUST0227,Kim Fleming,52,Female,Delhi,Telangana,P239,Sneakers,Footwear,4,10200,40800,7061.12,Credit Card,South
+ORD00038,2025-04-16,CUST0197,Kevin Castillo,48,Male,Hyderabad,Delhi,P414,Keyboard,Electronics,5,3750,18750,3261.46,Cash on Delivery,North
+ORD00039,2025-12-02,CUST0058,Kathryn Boyd,43,Female,Bengaluru,Karnataka,P200,Sneakers,Footwear,5,35574,177870,13499.9,Credit Card,West
+ORD00040,2025-11-26,CUST0157,Rebecca Baker,43,Female,Chennai,Delhi,P294,Table,Home,5,4967,24835,3647.49,UPI,South
+ORD00041,2025-05-15,CUST0031,Gregory Gonzalez,20,Female,Hyderabad,Karnataka,P859,Lamp,Home,1,18184,18184,4201.34,Cash on Delivery,North
+ORD00042,2025-07-11,CUST0179,Brenda Day,56,Female,Chennai,Maharashtra,P789,Shoes,Footwear,5,29109,145545,10727.31,Debit Card,East
+ORD00043,2026-03-31,CUST0217,Heather Russo,19,Male,Mumbai,Maharashtra,P979,Headphones,Electronics,3,16220,48660,7941.45,UPI,North
+ORD00044,2024-12-28,CUST0019,Sarah Wright,33,Male,Delhi,Maharashtra,P235,Sandals,Footwear,1,22912,22912,4995.47,Credit Card,North
+ORD00045,2026-05-19,CUST0068,Eugene Martin,32,Male,Mumbai,Karnataka,P686,T-Shirt,Clothing,3,10402,31206,2391.1,Debit Card,South
+ORD00046,2025-01-22,CUST0014,Daniel Hardy,35,Male,Hyderabad,Delhi,P337,Laptop,Electronics,3,16027,48081,5506.28,Credit Card,South
+ORD00047,2024-12-17,CUST0130,Monica Jones,38,Female,Chennai,Maharashtra,P283,Lamp,Home,4,39529,158116,25848.15,Credit Card,West
+ORD00048,2025-09-27,CUST0108,Zachary White,20,Male,Delhi,Maharashtra,P966,T-Shirt,Clothing,2,30272,60544,7490.08,UPI,West
+ORD00049,2024-09-24,CUST0048,Sharon Pugh,63,Male,Chennai,Telangana,P918,Jeans,Clothing,1,10605,10605,863.72,Cash on Delivery,North
+ORD00050,2025-02-27,CUST0232,Anna Smith,46,Female,Bengaluru,Telangana,P882,Shirt,Clothing,2,36860,73720,18119.63,Cash on Delivery,North
+ORD00051,2025-06-19,CUST0211,Natalie Anderson,32,Male,Hyderabad,Karnataka,P923,Sneakers,Footwear,5,13280,66400,6333.14,Cash on Delivery,South
+ORD00052,2025-02-11,CUST0041,Melissa Williams,20,Male,Delhi,Maharashtra,P315,Jacket,Clothing,2,26204,52408,2923.9,UPI,East
+ORD00053,2025-05-18,CUST0213,Amber Lee,57,Male,Chennai,Delhi,P140,Shoes,Footwear,1,35606,35606,6205.45,Cash on Delivery,South
+ORD00054,2025-09-29,CUST0077,Brandy Martin,37,Male,Delhi,Tamil Nadu,P300,Lamp,Home,5,16194,80970,8521.58,Cash on Delivery,East
+ORD00055,2025-09-05,CUST0001,Laura Clark,25,Female,Hyderabad,Karnataka,P550,Lamp,Home,2,45054,90108,4824.78,Debit Card,East
+ORD00056,2025-02-11,CUST0239,Tina Boyer,40,Male,Chennai,Delhi,P612,Bottle,Home,3,20808,62424,3897.77,UPI,East
+ORD00057,2025-01-18,CUST0228,Stephanie Hayes,38,Female,Mumbai,Maharashtra,P122,Keyboard,Electronics,5,41111,205555,24655.2,Credit Card,South
+ORD00058,2025-12-25,CUST0185,Diana Ochoa,39,Female,Bengaluru,Telangana,P700,Lamp,Home,1,49657,49657,12034.45,Cash on Delivery,East
+ORD00059,2025-10-02,CUST0200,Brandi Graham,42,Female,Chennai,Tamil Nadu,P426,Jacket,Clothing,2,16766,33532,5629.53,Debit Card,East
+ORD00060,2025-11-19,CUST0096,Kayla Davis,65,Male,Hyderabad,Delhi,P999,Sandals,Footwear,5,20219,101095,8397.58,Debit Card,South
+ORD00061,2024-11-05,CUST0127,Joshua Knight Jr.,25,Female,Chennai,Karnataka,P929,Keyboard,Electronics,2,45054,90108,18982.96,Cash on Delivery,West
+ORD00062,2024-06-23,CUST0220,Robert Wallace,45,Female,Mumbai,Tamil Nadu,P440,Shoes,Footwear,5,15408,77040,17200.76,UPI,West
+ORD00063,2026-01-17,CUST0192,Michelle Phillips,33,Male,Bengaluru,Maharashtra,P612,Table,Home,3,34322,102966,8254.84,Debit Card,West
+ORD00064,2024-08-12,CUST0031,Alicia Smith,30,Male,Mumbai,Tamil Nadu,P257,Shirt,Clothing,5,5305,26525,1804.87,Credit Card,North
+ORD00065,2025-05-19,CUST0094,Aaron Miles,30,Male,Delhi,Telangana,P555,Jacket,Clothing,3,6329,18987,4408.87,Cash on Delivery,West
+ORD00066,2025-11-22,CUST0090,Donald Sparks,48,Male,Delhi,Delhi,P873,Headphones,Electronics,4,23720,94880,11537.2,Debit Card,West
+ORD00067,2025-08-15,CUST0160,Lawrence Johns,59,Female,Mumbai,Karnataka,P288,Shoes,Footwear,4,34505,138020,19021.71,Credit Card,North
+ORD00068,2025-10-28,CUST0102,Thomas Stanley,38,Male,Bengaluru,Karnataka,P205,Jeans,Clothing,3,41974,125922,8468.51,UPI,East
+ORD00069,2026-01-05,CUST0196,Sandra Shelton,18,Female,Hyderabad,Karnataka,P722,Keyboard,Electronics,4,2517,10068,1312.89,Credit Card,East
+ORD00070,2025-11-11,CUST0063,Daniel Bryant,54,Female,Hyderabad,Delhi,P234,T-Shirt,Clothing,5,33714,168570,12822.09,Credit Card,East
+ORD00071,2024-09-13,CUST0087,Deborah Rice,64,Male,Delhi,Karnataka,P321,Sandals,Footwear,4,16057,64228,7853.49,UPI,West
+ORD00072,2026-03-16,CUST0013,Matthew Welch,58,Male,Hyderabad,Tamil Nadu,P654,Table,Home,1,13435,13435,2479.42,Debit Card,West
+ORD00073,2025-02-20,CUST0229,Michael Powell,56,Female,Bengaluru,Delhi,P259,Lamp,Home,2,10561,21122,2268.7,Cash on Delivery,South
+ORD00074,2024-08-04,CUST0219,Scott Cook,54,Male,Delhi,Delhi,P151,Shirt,Clothing,5,38438,192190,37358.18,Debit Card,West
+ORD00075,2024-08-05,CUST0200,Joseph Bautista,19,Female,Delhi,Tamil Nadu,P570,Sneakers,Footwear,2,33457,66914,5320.01,Cash on Delivery,East
+ORD00076,2025-10-31,CUST0247,April Villegas,65,Female,Bengaluru,Karnataka,P350,T-Shirt,Clothing,2,8192,16384,3139.3,UPI,East
+ORD00077,2024-09-12,CUST0044,Marc Duran,24,Male,Delhi,Maharashtra,P265,Jeans,Clothing,1,15252,15252,1693.7,UPI,North
+ORD00078,2024-12-05,CUST0154,Jack Russell,33,Female,Mumbai,Delhi,P519,Sneakers,Footwear,4,29254,117016,7532.59,UPI,West
+ORD00079,2024-08-15,CUST0249,Brett Herring,30,Female,Chennai,Delhi,P454,Shoes,Footwear,3,6769,20307,4078.0,Cash on Delivery,East
+ORD00080,2026-04-20,CUST0091,William Morris,36,Female,Delhi,Maharashtra,P753,Chair,Home,5,36727,183635,25048.45,UPI,East
+ORD00081,2026-04-07,CUST0131,Theresa Barrera,44,Male,Delhi,Tamil Nadu,P166,Shirt,Clothing,3,29357,88071,21461.69,Debit Card,East
+ORD00082,2026-06-05,CUST0116,David Valdez,65,Male,Bengaluru,Delhi,P452,Shoes,Footwear,3,48783,146349,29767.59,Credit Card,West
+ORD00083,2026-05-07,CUST0137,Craig Edwards,62,Female,Chennai,Tamil Nadu,P141,Shoes,Footwear,3,36422,109266,16079.66,Credit Card,North
+ORD00084,2025-05-03,CUST0124,Angel Cruz,51,Female,Hyderabad,Delhi,P408,Table,Home,4,24198,96792,18541.76,Credit Card,North
+ORD00085,2025-06-26,CUST0242,Todd Lane,41,Male,Bengaluru,Tamil Nadu,P620,Shirt,Clothing,2,24439,48878,5415.2,Debit Card,North
+ORD00086,2025-01-27,CUST0098,Justin Cruz,51,Male,Mumbai,Maharashtra,P920,Bottle,Home,1,15572,15572,952.41,UPI,East
+ORD00087,2024-08-29,CUST0080,Mr. Steven Taylor,63,Male,Chennai,Delhi,P918,Chair,Home,4,38583,154332,31484.35,Cash on Delivery,East
+ORD00088,2025-02-25,CUST0018,Frederick Williams,20,Male,Mumbai,Delhi,P976,T-Shirt,Clothing,5,46914,234570,15134.41,UPI,West
+ORD00089,2024-10-06,CUST0187,Terry Clark,47,Male,Chennai,Telangana,P148,Shoes,Footwear,2,6337,12674,1073.11,Debit Card,East
+ORD00090,2025-03-02,CUST0151,Connor Burke,25,Male,Hyderabad,Tamil Nadu,P688,Table,Home,2,43983,87966,10367.57,UPI,South
+ORD00091,2025-08-23,CUST0215,Kelly Price,26,Female,Chennai,Karnataka,P191,Shoes,Footwear,2,32773,65546,7311.61,Cash on Delivery,South
+ORD00092,2024-09-14,CUST0061,Brandon Bell,51,Male,Chennai,Karnataka,P256,Shoes,Footwear,3,14589,43767,3804.5,Credit Card,North
+ORD00093,2024-08-01,CUST0142,Richard Torres,50,Female,Chennai,Telangana,P376,Keyboard,Electronics,3,29919,89757,5095.19,Credit Card,North
+ORD00094,2026-03-22,CUST0158,Michelle Peterson,58,Female,Chennai,Tamil Nadu,P438,Shirt,Clothing,2,1669,3338,714.12,Credit Card,South
+ORD00095,2026-06-08,CUST0190,Brian Gardner,21,Male,Delhi,Maharashtra,P622,Keyboard,Electronics,2,28423,56846,13577.14,UPI,North
+ORD00096,2025-04-19,CUST0235,Daniel Davis,34,Male,Mumbai,Maharashtra,P799,Bottle,Home,1,25129,25129,2924.58,Debit Card,West
+ORD00097,2026-01-07,CUST0144,Kimberly Smith,55,Male,Delhi,Delhi,P679,Keyboard,Electronics,3,9012,27036,3113.75,Cash on Delivery,East
+ORD00098,2025-02-01,CUST0184,Kelly Johnson,34,Male,Bengaluru,Karnataka,P420,Sneakers,Footwear,5,40995,204975,23355.58,UPI,East
+ORD00099,2025-10-26,CUST0103,Glenn Walker,34,Female,Bengaluru,Delhi,P415,Monitor,Electronics,2,24063,48126,4842.39,Debit Card,South
+ORD00100,2025-08-14,CUST0216,Rebecca Rice,35,Male,Delhi,Tamil Nadu,P966,Mouse,Electronics,2,33861,67722,8938.77,UPI,West
+ORD00101,2024-07-29,CUST0192,Christie Andrade,34,Female,Chennai,Karnataka,P756,T-Shirt,Clothing,3,25627,76881,9013.82,Debit Card,South
+ORD00102,2025-06-27,CUST0071,Lisa Bailey,62,Female,Delhi,Karnataka,P858,Shirt,Clothing,4,43618,174472,28481.76,UPI,South
+ORD00103,2025-06-21,CUST0053,Joshua Olson,19,Female,Hyderabad,Maharashtra,P854,Jacket,Clothing,1,19794,19794,2499.08,Debit Card,South
+ORD00104,2025-02-12,CUST0128,Tiffany Elliott,32,Male,Delhi,Delhi,P699,Shoes,Footwear,4,21094,84376,15327.92,Debit Card,East
+ORD00105,2024-07-06,CUST0034,Jared Garcia,32,Male,Hyderabad,Tamil Nadu,P552,Table,Home,1,9465,9465,860.76,UPI,West
+ORD00106,2026-06-10,CUST0077,Christine Booth,19,Female,Delhi,Maharashtra,P365,Table,Home,1,34576,34576,2693.45,UPI,East
+ORD00107,2026-03-20,CUST0006,Maria Baker,49,Male,Bengaluru,Telangana,P602,Laptop,Electronics,3,40148,120444,13365.67,Cash on Delivery,West
+ORD00108,2026-03-03,CUST0060,Joseph Jones,33,Male,Mumbai,Delhi,P347,Sandals,Footwear,2,46428,92856,17584.11,UPI,South
+ORD00109,2026-02-04,CUST0074,Timothy Turner,63,Male,Chennai,Karnataka,P406,Sneakers,Footwear,4,684,2736,276.68,Cash on Delivery,West
+ORD00110,2026-03-19,CUST0168,Lisa Banks DVM,50,Male,Bengaluru,Delhi,P432,T-Shirt,Clothing,4,49215,196860,23091.87,Credit Card,East
+ORD00111,2025-01-30,CUST0014,Mark Burns,57,Male,Chennai,Maharashtra,P916,Lamp,Home,1,35217,35217,6810.42,Cash on Delivery,South
+ORD00112,2024-11-25,CUST0078,Nicholas Goodwin,33,Female,Delhi,Maharashtra,P215,Shoes,Footwear,1,28991,28991,1854.84,Debit Card,West
+ORD00113,2024-07-15,CUST0140,Tara Warren DDS,64,Female,Bengaluru,Telangana,P784,Sandals,Footwear,3,19338,58014,13033.29,Cash on Delivery,South
+ORD00114,2025-02-27,CUST0112,Ryan Meyer,45,Male,Mumbai,Maharashtra,P640,Table,Home,2,25544,51088,3484.22,Debit Card,East
+ORD00115,2025-06-03,CUST0191,David Dixon,65,Male,Hyderabad,Delhi,P989,Laptop,Electronics,4,38308,153232,33351.08,UPI,South
+ORD00116,2025-03-04,CUST0103,Mr. Ryan Mccormick,61,Male,Bengaluru,Maharashtra,P325,Bottle,Home,4,4684,18736,4645.57,Credit Card,West
+ORD00117,2026-01-09,CUST0074,Amanda Sanchez,48,Female,Hyderabad,Karnataka,P405,Table,Home,1,39521,39521,9030.46,Credit Card,East
+ORD00118,2025-06-03,CUST0041,Shannon Chambers,57,Male,Delhi,Tamil Nadu,P786,Sneakers,Footwear,1,42947,42947,4579.47,Debit Card,North
+ORD00119,2025-06-24,CUST0174,Stephanie Franklin,50,Male,Bengaluru,Maharashtra,P670,Laptop,Electronics,1,14519,14519,2896.57,UPI,North
+ORD00120,2026-01-26,CUST0095,Michael Cook,35,Female,Chennai,Telangana,P453,Shoes,Footwear,2,27745,55490,13841.59,UPI,West
+ORD00121,2024-09-22,CUST0179,Angela Stevens,30,Female,Chennai,Maharashtra,P184,Jacket,Clothing,4,16847,67388,14536.45,Credit Card,West
+ORD00122,2025-01-11,CUST0075,Steve Fletcher,62,Female,Bengaluru,Karnataka,P567,Keyboard,Electronics,5,18652,93260,22426.52,UPI,North
+ORD00123,2026-04-11,CUST0112,Kimberly Arnold,38,Male,Hyderabad,Karnataka,P309,Headphones,Electronics,1,22521,22521,2071.69,Credit Card,North
+ORD00124,2025-01-30,CUST0100,Raven Roman,42,Male,Bengaluru,Tamil Nadu,P191,Jeans,Clothing,1,28348,28348,6641.12,Cash on Delivery,North
+ORD00125,2025-03-10,CUST0187,Jason Roberts,24,Male,Delhi,Tamil Nadu,P893,Sandals,Footwear,3,24418,73254,8582.51,Credit Card,South
+ORD00126,2024-12-29,CUST0242,Randy Barnes,58,Female,Delhi,Delhi,P854,Bottle,Home,1,20305,20305,2149.39,Debit Card,South
+ORD00127,2024-07-12,CUST0077,Dr. Ronnie Welch,23,Female,Mumbai,Telangana,P528,Shoes,Footwear,3,13488,40464,2382.12,UPI,East
+ORD00128,2026-04-21,CUST0037,Timothy Wood,62,Male,Hyderabad,Tamil Nadu,P671,Shirt,Clothing,3,42256,126768,18705.46,UPI,East
+ORD00129,2026-04-16,CUST0207,Matthew Foster,58,Female,Hyderabad,Telangana,P356,T-Shirt,Clothing,3,16796,50388,5068.65,Cash on Delivery,South
+ORD00130,2025-07-12,CUST0072,Anna Duke,59,Female,Chennai,Delhi,P121,Bottle,Home,2,23447,46894,7383.95,Cash on Delivery,West
+ORD00131,2025-04-01,CUST0162,Steven Davis,45,Male,Mumbai,Maharashtra,P767,Mouse,Electronics,4,15511,62044,4622.52,Cash on Delivery,South
+ORD00132,2025-12-26,CUST0180,Amy Tucker,31,Male,Hyderabad,Karnataka,P611,Sneakers,Footwear,4,43068,172272,35225.24,Cash on Delivery,South
+ORD00133,2025-08-04,CUST0019,Joseph Yoder,25,Female,Delhi,Maharashtra,P409,Chair,Home,2,30244,60488,10806.45,UPI,West
+ORD00134,2026-03-19,CUST0221,Tiffany Stewart,26,Male,Mumbai,Maharashtra,P884,Shirt,Clothing,4,48947,195788,14966.27,Cash on Delivery,North
+ORD00135,2026-01-23,CUST0085,Michael Brown,40,Male,Bengaluru,Maharashtra,P242,Headphones,Electronics,2,14270,28540,1581.94,Debit Card,North
+ORD00136,2026-05-18,CUST0008,Bryan Arias,43,Female,Hyderabad,Tamil Nadu,P398,Sneakers,Footwear,1,13603,13603,776.7,UPI,East
+ORD00137,2025-09-03,CUST0019,Deanna Gonzalez,19,Female,Hyderabad,Maharashtra,P351,Headphones,Electronics,1,23769,23769,4968.13,Credit Card,North
+ORD00138,2025-10-28,CUST0109,Patricia Kennedy PhD,57,Female,Mumbai,Delhi,P138,Shirt,Clothing,2,12037,24074,4328.33,Credit Card,West
+ORD00139,2026-03-07,CUST0228,Steven Dalton,48,Male,Bengaluru,Tamil Nadu,P368,Mouse,Electronics,5,13803,69015,8827.45,Debit Card,East
+ORD00140,2026-01-21,CUST0051,Elizabeth Smith,43,Female,Hyderabad,Maharashtra,P148,Monitor,Electronics,5,41564,207820,33900.26,Cash on Delivery,East
+ORD00141,2025-07-25,CUST0145,Fernando Wyatt,62,Female,Mumbai,Maharashtra,P604,Sneakers,Footwear,1,37647,37647,5132.62,Cash on Delivery,South
+ORD00142,2026-03-11,CUST0017,Patricia Patterson,34,Female,Chennai,Telangana,P975,Sneakers,Footwear,4,43237,172948,19301.57,UPI,East
+ORD00143,2025-10-23,CUST0152,Suzanne Johnson,38,Male,Delhi,Tamil Nadu,P539,Shoes,Footwear,3,43880,131640,23364.28,Cash on Delivery,South
+ORD00144,2025-04-13,CUST0045,Veronica Cain,39,Male,Bengaluru,Delhi,P698,Bottle,Home,5,15990,79950,14970.6,Credit Card,South
+ORD00145,2026-06-03,CUST0043,Lisa Porter,27,Male,Bengaluru,Karnataka,P123,Sneakers,Footwear,4,47747,190988,43561.74,Debit Card,North
+ORD00146,2025-01-18,CUST0045,Sharon Wallace,26,Female,Hyderabad,Telangana,P783,Headphones,Electronics,5,20604,103020,14017.43,Cash on Delivery,East
+ORD00147,2024-07-14,CUST0054,Alexander Chapman,38,Female,Hyderabad,Tamil Nadu,P680,Shoes,Footwear,2,1329,2658,148.92,Cash on Delivery,South
+ORD00148,2024-10-04,CUST0238,David Wilson,62,Male,Bengaluru,Karnataka,P772,T-Shirt,Clothing,4,35426,141704,26569.26,Credit Card,North
+ORD00149,2026-02-13,CUST0114,Connor Smith,33,Female,Mumbai,Tamil Nadu,P801,Monitor,Electronics,1,14868,14868,1880.6,Cash on Delivery,South
+ORD00150,2025-09-20,CUST0004,Dana Chambers,64,Female,Chennai,Telangana,P862,Sandals,Footwear,3,23845,71535,6966.13,Credit Card,North
+ORD00151,2025-05-03,CUST0213,Eric Mora,52,Male,Delhi,Maharashtra,P800,Keyboard,Electronics,4,27605,110420,20528.71,Credit Card,North
+ORD00152,2025-01-19,CUST0158,Stephanie Gomez,53,Female,Chennai,Tamil Nadu,P422,Shoes,Footwear,5,28765,143825,31180.99,Credit Card,South
+ORD00153,2024-08-24,CUST0141,Aaron Thompson DDS,57,Female,Delhi,Delhi,P185,Sneakers,Footwear,4,24058,96232,11125.76,Cash on Delivery,West
+ORD00154,2025-09-13,CUST0189,Christopher Willis,40,Male,Hyderabad,Telangana,P722,Jacket,Clothing,3,40980,122940,13476.11,Cash on Delivery,West
+ORD00155,2025-05-12,CUST0109,Terri Jones,63,Female,Chennai,Telangana,P271,T-Shirt,Clothing,4,46079,184316,9323.35,Debit Card,West
+ORD00156,2025-07-12,CUST0161,Kelsey Sullivan,54,Male,Chennai,Telangana,P280,Monitor,Electronics,3,42844,128532,12417.58,Credit Card,North
+ORD00157,2025-04-07,CUST0155,Ruben Santos,39,Male,Bengaluru,Maharashtra,P298,Shoes,Footwear,4,10527,42108,8563.67,Cash on Delivery,West
+ORD00158,2025-05-13,CUST0086,Alexandria Gardner,23,Female,Chennai,Delhi,P484,Shirt,Clothing,3,17951,53853,9365.7,UPI,West
+ORD00159,2026-05-01,CUST0182,Nathan Wright,64,Male,Hyderabad,Telangana,P230,Sneakers,Footwear,1,47178,47178,5679.46,UPI,South
+ORD00160,2026-01-01,CUST0053,Kristine Park,38,Male,Mumbai,Karnataka,P440,Sandals,Footwear,3,34839,104517,7026.79,UPI,South
+ORD00161,2025-06-30,CUST0037,Breanna Brown,64,Male,Bengaluru,Tamil Nadu,P192,Mouse,Electronics,2,7675,15350,2311.8,Cash on Delivery,East
+ORD00162,2025-10-04,CUST0066,Kathy Gonzalez,36,Male,Chennai,Delhi,P815,Bottle,Home,1,36571,36571,2282.5,Debit Card,East
+ORD00163,2025-10-20,CUST0211,Courtney Hess,23,Male,Bengaluru,Tamil Nadu,P239,Laptop,Electronics,5,23446,117230,13446.79,Debit Card,North
+ORD00164,2025-07-05,CUST0188,Ryan Robles,45,Female,Chennai,Delhi,P449,Mouse,Electronics,1,34547,34547,2593.36,UPI,South
+ORD00165,2024-08-25,CUST0014,Katie Garcia,18,Female,Mumbai,Tamil Nadu,P241,Sandals,Footwear,1,42306,42306,2451.36,UPI,North
+ORD00166,2024-09-10,CUST0060,Brenda Baker,56,Female,Hyderabad,Telangana,P951,Bottle,Home,5,25948,129740,25418.19,UPI,East
+ORD00167,2025-10-28,CUST0053,Amber Price,40,Male,Mumbai,Karnataka,P121,Chair,Home,1,4635,4635,383.46,Debit Card,East
+ORD00168,2025-03-22,CUST0100,Tiffany Harrison,38,Female,Hyderabad,Telangana,P232,Chair,Home,1,25492,25492,1353.08,Cash on Delivery,West
+ORD00169,2026-01-17,CUST0124,Ricky Moore,38,Male,Delhi,Karnataka,P936,T-Shirt,Clothing,3,41442,124326,6901.1,Credit Card,South
+ORD00170,2026-05-25,CUST0144,Bethany French,29,Female,Mumbai,Tamil Nadu,P990,Keyboard,Electronics,4,7687,30748,5106.87,Debit Card,North
+ORD00171,2026-04-03,CUST0074,Angelica Zavala,63,Female,Mumbai,Telangana,P896,T-Shirt,Clothing,4,27956,111824,10756.47,Cash on Delivery,North
+ORD00172,2025-08-02,CUST0250,Joshua Bradley,62,Female,Hyderabad,Telangana,P307,Bottle,Home,5,36941,184705,34794.26,Debit Card,West
+ORD00173,2025-01-26,CUST0153,Charles Haynes,32,Female,Hyderabad,Delhi,P372,Jacket,Clothing,1,31315,31315,3372.58,Cash on Delivery,North
+ORD00174,2026-04-30,CUST0014,Crystal Williams,41,Female,Hyderabad,Maharashtra,P725,Table,Home,1,24484,24484,5103.65,UPI,West
+ORD00175,2025-07-28,CUST0080,Margaret Fisher,45,Male,Bengaluru,Maharashtra,P134,Shoes,Footwear,4,38426,153704,35690.47,UPI,South
+ORD00176,2026-04-28,CUST0167,James Freeman,33,Male,Mumbai,Maharashtra,P777,Bottle,Home,5,24519,122595,6322.04,Debit Card,North
+ORD00177,2025-01-23,CUST0027,Ryan Allen,52,Male,Mumbai,Telangana,P312,Sandals,Footwear,4,25240,100960,5693.36,Debit Card,South
+ORD00178,2025-03-15,CUST0003,Susan Fox,43,Male,Mumbai,Karnataka,P836,Sneakers,Footwear,5,49440,247200,49652.5,Credit Card,West
+ORD00179,2025-04-05,CUST0177,Lauren Thompson,49,Male,Chennai,Tamil Nadu,P580,Sandals,Footwear,3,40631,121893,30330.11,Credit Card,East
+ORD00180,2026-02-27,CUST0187,Nathaniel Edwards,29,Male,Bengaluru,Telangana,P526,Chair,Home,4,3359,13436,1683.49,Debit Card,West
+ORD00181,2025-09-24,CUST0150,Lisa Rodriguez,53,Female,Hyderabad,Delhi,P362,Bottle,Home,4,9400,37600,8705.62,Debit Card,West
+ORD00182,2026-03-02,CUST0217,James Costa,55,Female,Bengaluru,Telangana,P864,Table,Home,2,40339,80678,4478.45,Debit Card,East
+ORD00183,2025-10-27,CUST0001,Tammie Young,56,Male,Mumbai,Delhi,P646,Sneakers,Footwear,3,614,1842,185.43,Debit Card,East
+ORD00184,2024-07-25,CUST0187,Kenneth Rowe,45,Male,Mumbai,Karnataka,P942,Keyboard,Electronics,4,25968,103872,19559.02,Cash on Delivery,North
+ORD00185,2024-11-16,CUST0116,Jacqueline Strong,20,Female,Chennai,Karnataka,P459,Lamp,Home,1,850,850,103.72,Cash on Delivery,South
+ORD00186,2024-09-15,CUST0218,Monique Anderson,39,Male,Hyderabad,Maharashtra,P996,Sandals,Footwear,5,7817,39085,5508.89,Cash on Delivery,North
+ORD00187,2025-08-17,CUST0084,David Johnson,45,Male,Chennai,Tamil Nadu,P855,Jeans,Clothing,1,636,636,58.83,Credit Card,South
+ORD00188,2025-03-04,CUST0089,Joshua Wilson,35,Male,Delhi,Tamil Nadu,P445,Jacket,Clothing,5,28811,144055,14595.29,Credit Card,East
+ORD00189,2026-06-14,CUST0063,Debra Anderson,61,Male,Delhi,Tamil Nadu,P834,Laptop,Electronics,2,504,1008,156.99,Debit Card,South
+ORD00190,2026-06-10,CUST0074,Mr. Gary Krueger,53,Female,Chennai,Maharashtra,P895,Chair,Home,5,42087,210435,36986.31,Cash on Delivery,North
+ORD00191,2025-10-15,CUST0237,Monica Cox,22,Female,Chennai,Maharashtra,P189,Headphones,Electronics,2,12519,25038,2112.1,Debit Card,North
+ORD00192,2024-12-28,CUST0215,Amy Campbell,39,Female,Mumbai,Tamil Nadu,P288,Mouse,Electronics,3,17775,53325,3644.15,Credit Card,West
+ORD00193,2024-11-28,CUST0034,Dustin Mckenzie,54,Male,Chennai,Tamil Nadu,P413,Jeans,Clothing,3,29068,87204,13108.37,Credit Card,South
+ORD00194,2025-12-09,CUST0141,Jessica Mitchell,28,Male,Bengaluru,Tamil Nadu,P598,T-Shirt,Clothing,2,9423,18846,2107.82,Cash on Delivery,West
+ORD00195,2024-10-01,CUST0246,Martin Gibbs,59,Male,Delhi,Telangana,P843,Bottle,Home,1,467,467,86.99,Cash on Delivery,South
+ORD00196,2025-05-29,CUST0243,Zachary Coleman,36,Male,Mumbai,Delhi,P608,Mouse,Electronics,1,1135,1135,121.43,Debit Card,South
+ORD00197,2025-03-03,CUST0111,Robert Hunt,49,Male,Chennai,Maharashtra,P240,Sneakers,Footwear,2,32358,64716,9862.33,UPI,South
+ORD00198,2025-01-24,CUST0164,Ryan Edwards,28,Female,Chennai,Telangana,P122,Sandals,Footwear,2,14422,28844,7072.45,Credit Card,South
+ORD00199,2025-04-10,CUST0248,Christina Cook,58,Female,Bengaluru,Maharashtra,P970,Chair,Home,2,43377,86754,13649.44,Debit Card,North
+ORD00200,2025-03-16,CUST0188,Katherine Miller,43,Male,Delhi,Maharashtra,P894,Laptop,Electronics,5,21250,106250,24340.61,UPI,South
+ORD00201,2025-06-14,CUST0033,Timothy Humphrey,47,Male,Hyderabad,Karnataka,P882,Mouse,Electronics,5,27178,135890,7546.72,Credit Card,East
+ORD00202,2025-02-25,CUST0054,Mark Lowe,27,Female,Mumbai,Tamil Nadu,P491,Shirt,Clothing,1,17078,17078,1337.96,Credit Card,South
+ORD00203,2024-09-28,CUST0013,Gregory Lopez,29,Female,Chennai,Delhi,P972,Lamp,Home,2,400,800,154.95,UPI,North
+ORD00204,2024-11-10,CUST0136,Andrew Davis,35,Male,Mumbai,Karnataka,P164,Jacket,Clothing,5,39549,197745,29512.77,UPI,South
+ORD00205,2025-02-17,CUST0206,David Thompson,50,Male,Hyderabad,Maharashtra,P300,T-Shirt,Clothing,5,5908,29540,6947.2,UPI,South
+ORD00206,2025-06-04,CUST0046,Brian Wolfe,65,Male,Chennai,Delhi,P591,Lamp,Home,1,26427,26427,3509.22,UPI,South
+ORD00207,2024-08-21,CUST0048,Desiree Pratt,45,Male,Chennai,Tamil Nadu,P204,Lamp,Home,3,46268,138804,20245.91,Debit Card,North
+ORD00208,2026-06-20,CUST0147,Brandon Evans,48,Female,Delhi,Maharashtra,P505,Sneakers,Footwear,5,23286,116430,20595.48,UPI,East
+ORD00209,2025-10-22,CUST0074,Barbara Hansen,26,Male,Hyderabad,Maharashtra,P550,Chair,Home,3,8226,24678,2624.1,Cash on Delivery,North
+ORD00210,2024-08-05,CUST0029,Nicholas Rodriguez,57,Male,Delhi,Delhi,P516,Shirt,Clothing,5,35094,175470,25781.75,Credit Card,North
+ORD00211,2024-06-28,CUST0059,Miranda Alvarez,44,Male,Chennai,Delhi,P514,Mouse,Electronics,5,8422,42110,7369.35,Credit Card,South
+ORD00212,2025-08-31,CUST0126,Robert Ortega,56,Female,Chennai,Telangana,P942,Shirt,Clothing,2,32022,64044,8514.63,Credit Card,North
+ORD00213,2025-01-03,CUST0088,James Davis,38,Male,Mumbai,Karnataka,P878,Chair,Home,3,2607,7821,426.08,Credit Card,West
+ORD00214,2025-07-07,CUST0168,Theresa Vargas,55,Male,Hyderabad,Karnataka,P762,Lamp,Home,3,14899,44697,3925.88,Debit Card,East
+ORD00215,2025-08-28,CUST0009,Marissa Chapman,36,Female,Hyderabad,Telangana,P644,Shirt,Clothing,1,2095,2095,368.76,Debit Card,East
+ORD00216,2025-02-13,CUST0154,Brandon Lewis,27,Female,Hyderabad,Tamil Nadu,P985,Shirt,Clothing,1,27797,27797,2250.5,Debit Card,West
+ORD00217,2026-05-29,CUST0052,Elizabeth White,63,Male,Bengaluru,Tamil Nadu,P881,Laptop,Electronics,1,3340,3340,559.29,UPI,North
+ORD00218,2024-11-23,CUST0016,Martha Gomez,39,Male,Hyderabad,Tamil Nadu,P384,Laptop,Electronics,3,1747,5241,606.77,Credit Card,West
+ORD00219,2025-06-26,CUST0201,James Evans,56,Male,Bengaluru,Maharashtra,P223,Bottle,Home,1,24799,24799,3296.32,Cash on Delivery,North
+ORD00220,2024-11-22,CUST0058,Kayla Lee,18,Male,Bengaluru,Tamil Nadu,P912,Bottle,Home,4,1717,6868,1214.05,Cash on Delivery,East
+ORD00221,2026-01-26,CUST0002,Andrew Arias,63,Male,Bengaluru,Telangana,P580,Monitor,Electronics,1,43249,43249,7340.97,Cash on Delivery,South
+ORD00222,2025-01-04,CUST0117,Veronica Washington,18,Female,Delhi,Telangana,P539,Sandals,Footwear,4,22516,90064,22173.55,Credit Card,East
+ORD00223,2025-12-07,CUST0006,Lance Smith,20,Female,Delhi,Delhi,P387,Shirt,Clothing,2,44840,89680,9178.92,Cash on Delivery,North
+ORD00224,2026-02-08,CUST0192,Stephanie Lee,18,Male,Delhi,Maharashtra,P803,Monitor,Electronics,2,29542,59084,14077.76,Credit Card,South
+ORD00225,2025-02-17,CUST0042,Sophia Munoz,40,Male,Chennai,Telangana,P460,Sandals,Footwear,5,6023,30115,6948.87,Debit Card,West
+ORD00226,2025-01-01,CUST0191,Kristina Thomas DDS,39,Male,Chennai,Tamil Nadu,P847,Sandals,Footwear,3,49557,148671,23201.12,Cash on Delivery,West
+ORD00227,2025-01-25,CUST0236,Michelle Butler,21,Male,Hyderabad,Telangana,P321,Headphones,Electronics,5,26498,132490,28413.58,UPI,North
+ORD00228,2024-06-30,CUST0250,Joseph Meyer,43,Female,Delhi,Karnataka,P482,Shoes,Footwear,3,46105,138315,26309.22,Credit Card,East
+ORD00229,2024-08-16,CUST0013,Tara Payne,46,Female,Bengaluru,Karnataka,P108,Sneakers,Footwear,4,28093,112372,21917.07,UPI,East
+ORD00230,2025-10-09,CUST0012,Nicholas Butler,63,Male,Hyderabad,Maharashtra,P685,Mouse,Electronics,1,27016,27016,5917.67,Cash on Delivery,East
+ORD00231,2024-09-28,CUST0106,Regina Snyder,55,Male,Mumbai,Telangana,P258,Laptop,Electronics,2,28858,57716,9052.08,UPI,West
+ORD00232,2025-05-19,CUST0167,Kevin Miller,41,Female,Chennai,Delhi,P914,Bottle,Home,4,13394,53576,10326.93,Cash on Delivery,West
+ORD00233,2026-02-13,CUST0148,Katherine Mcdonald,29,Female,Delhi,Delhi,P495,Mouse,Electronics,2,7128,14256,3209.65,Credit Card,North
+ORD00234,2025-05-21,CUST0116,Dawn Mcfarland,44,Male,Delhi,Delhi,P354,Shoes,Footwear,5,4262,21310,2270.43,Debit Card,South
+ORD00235,2025-12-17,CUST0227,Mason Thompson,42,Male,Mumbai,Delhi,P988,Monitor,Electronics,4,47013,188052,27881.72,Debit Card,East
+ORD00236,2026-03-01,CUST0230,Lauren Parker,33,Male,Hyderabad,Telangana,P127,Jeans,Clothing,2,33159,66318,4509.02,Debit Card,South
+ORD00237,2026-02-03,CUST0220,Michael Williams,59,Female,Bengaluru,Telangana,P478,Chair,Home,5,37905,189525,15742.47,Credit Card,South
+ORD00238,2024-11-18,CUST0097,Susan Herring,56,Female,Hyderabad,Telangana,P807,Jacket,Clothing,3,43186,129558,13604.68,Debit Card,West
+ORD00239,2024-11-29,CUST0046,Brian Jones,63,Female,Chennai,Karnataka,P329,Chair,Home,4,47793,191172,22079.64,UPI,East
+ORD00240,2025-11-11,CUST0116,Mary Cook,33,Female,Mumbai,Delhi,P619,Mouse,Electronics,2,39619,79238,16443.39,Cash on Delivery,South
+ORD00241,2024-09-26,CUST0162,Melissa Mathis,32,Male,Mumbai,Karnataka,P257,Mouse,Electronics,3,17123,51369,12651.56,UPI,East
+ORD00242,2025-10-04,CUST0152,Stacy Prince,63,Male,Delhi,Karnataka,P190,Lamp,Home,2,27492,54984,10311.47,Debit Card,West
+ORD00243,2025-04-18,CUST0103,Janet Khan,47,Female,Bengaluru,Telangana,P122,T-Shirt,Clothing,4,43864,175456,22569.5,Debit Card,West
+ORD00244,2025-12-20,CUST0021,Jennifer Price,55,Male,Hyderabad,Tamil Nadu,P621,Table,Home,5,3987,19935,4181.49,Cash on Delivery,South
+ORD00245,2026-05-18,CUST0151,Joseph Miller,47,Male,Chennai,Delhi,P606,Table,Home,3,5861,17583,2277.74,UPI,East
+ORD00246,2024-09-11,CUST0004,William Bray,39,Female,Chennai,Maharashtra,P642,T-Shirt,Clothing,4,26748,106992,17803.07,Debit Card,South
+ORD00247,2025-09-02,CUST0226,Kelly Berg,44,Female,Bengaluru,Telangana,P786,Sandals,Footwear,4,19022,76088,9578.52,Credit Card,South
+ORD00248,2024-12-31,CUST0075,Timothy Coleman,22,Female,Bengaluru,Maharashtra,P980,Sneakers,Footwear,5,849,4245,765.61,UPI,South
+ORD00249,2025-05-30,CUST0114,Angel Garner,54,Female,Hyderabad,Delhi,P434,Table,Home,3,2189,6567,1068.59,Credit Card,West
+ORD00250,2024-11-11,CUST0034,Angela Zuniga,61,Male,Mumbai,Delhi,P980,Shirt,Clothing,5,40517,202585,50178.05,Cash on Delivery,East
+ORD00251,2024-07-04,CUST0037,Gerald Mullins,55,Female,Delhi,Delhi,P786,Monitor,Electronics,4,14301,57204,5672.1,UPI,South
+ORD00252,2024-07-22,CUST0203,Curtis Key,48,Female,Bengaluru,Telangana,P787,Sneakers,Footwear,1,44476,44476,10327.45,Credit Card,North
+ORD00253,2026-04-09,CUST0206,David Cruz,61,Female,Hyderabad,Delhi,P726,Jacket,Clothing,3,30026,90078,13093.69,Debit Card,North
+ORD00254,2025-11-19,CUST0173,Amy Blake,41,Male,Chennai,Delhi,P356,Sandals,Footwear,4,1997,7988,1922.62,UPI,West
+ORD00255,2026-05-15,CUST0184,Michael Cox,34,Female,Chennai,Maharashtra,P722,Shoes,Footwear,3,32907,98721,17077.31,Credit Card,South
+ORD00256,2025-06-01,CUST0227,Brian Joseph,24,Male,Chennai,Delhi,P491,Jacket,Clothing,4,9700,38800,8671.43,Debit Card,South
+ORD00257,2026-04-25,CUST0122,Todd Thompson,52,Female,Delhi,Telangana,P687,Mouse,Electronics,5,8176,40880,3650.39,Credit Card,East
+ORD00258,2026-01-24,CUST0190,Elizabeth Torres,20,Female,Bengaluru,Telangana,P908,Table,Home,5,34212,171060,23515.94,UPI,West
+ORD00259,2026-02-25,CUST0042,Jason Lynch,53,Female,Mumbai,Karnataka,P450,Mouse,Electronics,4,2191,8764,1014.66,Cash on Delivery,South
+ORD00260,2025-11-23,CUST0045,Jennifer Thomas,20,Female,Hyderabad,Telangana,P691,Lamp,Home,2,17026,34052,7139.7,UPI,East
+ORD00261,2025-11-09,CUST0025,Angela Johnston,37,Female,Chennai,Maharashtra,P220,Sandals,Footwear,5,21699,108495,20424.47,UPI,North
+ORD00262,2025-05-29,CUST0220,Stacy Roberson,49,Male,Bengaluru,Tamil Nadu,P278,Monitor,Electronics,2,37940,75880,5508.7,Debit Card,West
+ORD00263,2024-10-25,CUST0223,Melissa Rodriguez,27,Male,Chennai,Tamil Nadu,P574,Chair,Home,2,729,1458,170.63,Credit Card,North
+ORD00264,2025-11-14,CUST0191,Kyle Young,28,Female,Bengaluru,Karnataka,P154,Jeans,Clothing,1,47056,47056,11551.3,Debit Card,North
+ORD00265,2024-09-08,CUST0241,Steven Morrison,62,Female,Delhi,Maharashtra,P692,Shirt,Clothing,5,38751,193755,23564.58,Cash on Delivery,West
+ORD00266,2025-08-29,CUST0011,Sandra Johnson,54,Male,Chennai,Delhi,P515,Sandals,Footwear,4,6222,24888,3245.64,Credit Card,West
+ORD00267,2025-04-15,CUST0046,Adam Snyder,32,Female,Bengaluru,Telangana,P297,Mouse,Electronics,5,21383,106915,15285.75,Credit Card,West
+ORD00268,2024-08-03,CUST0008,Jennifer Wyatt,42,Male,Mumbai,Delhi,P121,Sandals,Footwear,1,48254,48254,5496.8,Debit Card,West
+ORD00269,2024-06-23,CUST0091,Tamara Wilson,51,Female,Chennai,Maharashtra,P492,Shoes,Footwear,3,46251,138753,29734.65,Debit Card,East
+ORD00270,2025-12-25,CUST0044,Megan Foster,35,Female,Delhi,Tamil Nadu,P133,Shoes,Footwear,3,46419,139257,21437.73,Credit Card,West
+ORD00271,2025-12-04,CUST0028,Kristina Davidson,22,Male,Chennai,Delhi,P945,Monitor,Electronics,1,12701,12701,2873.04,Credit Card,West
+ORD00272,2026-06-08,CUST0207,Erika Valencia,25,Female,Mumbai,Telangana,P286,Shoes,Footwear,5,7026,35130,3203.6,UPI,North
+ORD00273,2024-11-12,CUST0015,Alexa Manning,31,Male,Bengaluru,Maharashtra,P222,Keyboard,Electronics,3,13281,39843,6522.22,UPI,East
+ORD00274,2025-11-10,CUST0099,Jose Robles,37,Male,Mumbai,Tamil Nadu,P501,Mouse,Electronics,4,26043,104172,19989.5,UPI,East
+ORD00275,2026-02-19,CUST0245,James Becker,65,Female,Delhi,Telangana,P215,Mouse,Electronics,1,6736,6736,1464.28,Cash on Delivery,North
+ORD00276,2026-06-11,CUST0056,Michael Torres,64,Male,Hyderabad,Karnataka,P498,Lamp,Home,3,5188,15564,1933.84,Credit Card,North
+ORD00277,2025-01-12,CUST0076,Kenneth Flores,51,Female,Chennai,Delhi,P874,Shoes,Footwear,4,9776,39104,6139.43,Credit Card,South
+ORD00278,2026-05-26,CUST0152,Keith Brown,30,Male,Chennai,Tamil Nadu,P354,Sandals,Footwear,4,1225,4900,536.22,UPI,West
+ORD00279,2026-03-11,CUST0171,Mark Kline,35,Male,Delhi,Maharashtra,P245,Sneakers,Footwear,3,6281,18843,3743.92,Credit Card,South
+ORD00280,2026-05-06,CUST0070,Paul Morris,48,Male,Hyderabad,Delhi,P897,Mouse,Electronics,2,13905,27810,2644.52,Debit Card,West
+ORD00281,2026-02-03,CUST0249,Anthony Jones,52,Male,Hyderabad,Telangana,P500,Shoes,Footwear,2,38786,77572,5215.68,Credit Card,East
+ORD00282,2024-09-18,CUST0250,Sarah Ford,49,Male,Hyderabad,Telangana,P810,Headphones,Electronics,2,37704,75408,10621.34,UPI,North
+ORD00283,2025-08-24,CUST0199,Joan Mills,21,Female,Hyderabad,Delhi,P178,Laptop,Electronics,2,37847,75694,8918.19,UPI,East
+ORD00284,2025-09-15,CUST0021,Terri Burnett,35,Male,Bengaluru,Karnataka,P416,Shirt,Clothing,4,7880,31520,7302.59,Cash on Delivery,East
+ORD00285,2026-01-20,CUST0246,James Carlson,65,Male,Chennai,Telangana,P177,T-Shirt,Clothing,5,23165,115825,17653.91,Cash on Delivery,South
+ORD00286,2024-11-10,CUST0025,Aaron Miller,54,Female,Mumbai,Telangana,P116,Headphones,Electronics,2,13810,27620,4489.83,Debit Card,East
+ORD00287,2024-08-23,CUST0095,Jennifer Gray DVM,65,Male,Bengaluru,Telangana,P588,Shirt,Clothing,4,12361,49444,6742.91,Cash on Delivery,North
+ORD00288,2025-03-22,CUST0108,Thomas Howard,36,Male,Bengaluru,Delhi,P358,Shoes,Footwear,3,19067,57201,10892.22,Cash on Delivery,East
+ORD00289,2025-08-22,CUST0172,Allison Murphy,44,Female,Hyderabad,Delhi,P480,Table,Home,2,24493,48986,4398.52,UPI,East
+ORD00290,2025-12-21,CUST0006,Alyssa Ross,63,Female,Mumbai,Delhi,P764,Mouse,Electronics,1,29886,29886,2807.57,UPI,East
+ORD00291,2025-07-22,CUST0161,Danny Williams,30,Male,Chennai,Tamil Nadu,P178,Jacket,Clothing,5,46899,234495,35778.68,UPI,South
+ORD00292,2025-11-02,CUST0206,Stephen Chapman,20,Female,Bengaluru,Maharashtra,P827,Monitor,Electronics,5,1819,9095,1137.99,Debit Card,East
+ORD00293,2025-06-02,CUST0133,Nicholas Meyer,63,Female,Hyderabad,Telangana,P893,Mouse,Electronics,5,33019,165095,35541.49,UPI,West
+ORD00294,2025-12-16,CUST0051,Julie Spears,26,Female,Hyderabad,Telangana,P683,Chair,Home,3,18674,56022,11838.71,Credit Card,East
+ORD00295,2025-04-07,CUST0225,Steven Gill,54,Male,Mumbai,Tamil Nadu,P334,Sandals,Footwear,2,13959,27918,2924.55,Credit Card,East
+ORD00296,2026-06-05,CUST0083,Alicia Herrera,22,Male,Chennai,Karnataka,P291,Shirt,Clothing,2,7833,15666,1965.1,UPI,South
+ORD00297,2025-12-14,CUST0092,Emily Perez,41,Male,Mumbai,Tamil Nadu,P537,Mouse,Electronics,5,8902,44510,7101.36,UPI,East
+ORD00298,2026-02-07,CUST0082,Kenneth Reynolds DVM,26,Female,Hyderabad,Karnataka,P976,Shirt,Clothing,4,12641,50564,2908.37,Credit Card,South
+ORD00299,2026-01-10,CUST0194,Carla Hernandez,34,Female,Hyderabad,Karnataka,P735,T-Shirt,Clothing,4,22591,90364,16885.27,UPI,North
+ORD00300,2024-11-24,CUST0104,Tiffany Nguyen,38,Female,Bengaluru,Karnataka,P526,T-Shirt,Clothing,2,39771,79542,19443.92,Credit Card,South
+ORD00301,2025-04-30,CUST0249,Kevin Wallace,21,Male,Bengaluru,Delhi,P815,Shoes,Footwear,2,30345,60690,10957.54,Cash on Delivery,North
+ORD00302,2024-08-26,CUST0063,Nancy Baldwin,18,Male,Mumbai,Telangana,P882,Shirt,Clothing,4,23268,93072,12124.05,Credit Card,East
+ORD00303,2026-04-13,CUST0029,Donald Chapman,24,Male,Bengaluru,Telangana,P412,Table,Home,4,2376,9504,694.51,UPI,West
+ORD00304,2025-07-11,CUST0250,Bryan Fowler,46,Female,Mumbai,Tamil Nadu,P159,Keyboard,Electronics,3,22064,66192,14948.12,UPI,South
+ORD00305,2026-06-09,CUST0174,Faith Foley,23,Female,Mumbai,Telangana,P405,Jeans,Clothing,2,46327,92654,9832.82,Cash on Delivery,East
+ORD00306,2024-07-14,CUST0083,Lisa Coleman,33,Male,Delhi,Karnataka,P643,Sneakers,Footwear,5,43226,216130,35213.04,Debit Card,North
+ORD00307,2025-11-29,CUST0188,Daniel Medina,55,Female,Mumbai,Delhi,P207,Lamp,Home,4,29583,118332,17130.6,UPI,West
+ORD00308,2024-07-06,CUST0193,Stephanie Barr,47,Female,Chennai,Karnataka,P211,Shirt,Clothing,2,15269,30538,6059.77,Credit Card,East
+ORD00309,2025-08-27,CUST0230,Dr. Brenda Jones,19,Female,Hyderabad,Karnataka,P793,T-Shirt,Clothing,2,2543,5086,922.06,Credit Card,East
+ORD00310,2024-07-29,CUST0138,Kristin Miller,32,Male,Bengaluru,Tamil Nadu,P456,Shirt,Clothing,5,28343,141715,29432.01,Debit Card,North
+ORD00311,2024-12-04,CUST0017,Zachary Small,28,Female,Bengaluru,Telangana,P222,Jeans,Clothing,2,49094,98188,20393.67,UPI,West
+ORD00312,2026-01-10,CUST0214,Katelyn Anderson,63,Male,Bengaluru,Delhi,P108,Table,Home,1,5799,5799,443.15,Cash on Delivery,West
+ORD00313,2025-06-22,CUST0031,Alejandro Meza,34,Female,Delhi,Delhi,P625,Sneakers,Footwear,1,45051,45051,9034.93,Credit Card,South
+ORD00314,2024-11-24,CUST0135,Stephen Hamilton,36,Female,Hyderabad,Telangana,P952,Shirt,Clothing,2,33543,67086,16375.54,Cash on Delivery,South
+ORD00315,2024-09-08,CUST0039,David Gonzalez,60,Female,Hyderabad,Tamil Nadu,P379,Sandals,Footwear,3,1504,4512,349.61,UPI,North
+ORD00316,2025-05-22,CUST0045,Thomas May,30,Male,Delhi,Tamil Nadu,P188,Mouse,Electronics,4,40297,161188,29896.43,Debit Card,South
+ORD00317,2025-08-02,CUST0229,Theresa Smith,50,Male,Chennai,Delhi,P122,Shoes,Footwear,3,48359,145077,23154.99,Debit Card,North
+ORD00318,2025-06-10,CUST0137,James Marshall,37,Female,Delhi,Telangana,P799,Jeans,Clothing,5,34938,174690,34706.36,Cash on Delivery,West
+ORD00319,2026-04-24,CUST0162,Stacy Clayton,42,Male,Delhi,Tamil Nadu,P200,Chair,Home,4,9018,36072,8187.44,UPI,East
+ORD00320,2025-01-26,CUST0073,Andrew Sullivan,31,Female,Delhi,Maharashtra,P368,Mouse,Electronics,2,40826,81652,6921.1,Cash on Delivery,South
+ORD00321,2025-07-22,CUST0133,Christopher Smith,38,Male,Bengaluru,Telangana,P733,Mouse,Electronics,2,21461,42922,8733.16,UPI,West
+ORD00322,2025-04-28,CUST0128,Jennifer Burns,47,Male,Mumbai,Karnataka,P835,Laptop,Electronics,5,30509,152545,24276.02,UPI,North
+ORD00323,2025-02-02,CUST0195,Bonnie Thompson,57,Male,Mumbai,Telangana,P394,Sneakers,Footwear,5,16771,83855,10211.31,Debit Card,North
+ORD00324,2025-03-27,CUST0244,Brian Bauer,39,Male,Hyderabad,Telangana,P574,Table,Home,1,31384,31384,2940.36,Cash on Delivery,East
+ORD00325,2025-11-07,CUST0105,Anthony Pugh,27,Male,Mumbai,Tamil Nadu,P405,Shirt,Clothing,2,15393,30786,5997.77,UPI,East
+ORD00326,2026-06-22,CUST0112,Craig Potter,65,Male,Delhi,Maharashtra,P573,Lamp,Home,1,32997,32997,4399.09,UPI,North
+ORD00327,2025-11-08,CUST0175,Christine Owens,45,Male,Delhi,Delhi,P962,Laptop,Electronics,2,30334,60668,3390.63,Cash on Delivery,West
+ORD00328,2025-02-27,CUST0084,Stacy Moore,24,Female,Mumbai,Maharashtra,P991,Shirt,Clothing,1,20090,20090,1875.13,Cash on Delivery,East
+ORD00329,2025-04-13,CUST0053,Jeffrey Fry,39,Female,Delhi,Telangana,P216,Monitor,Electronics,1,47538,47538,9298.92,Debit Card,North
+ORD00330,2025-05-13,CUST0135,Zoe Moses,47,Male,Bengaluru,Telangana,P473,Keyboard,Electronics,5,26036,130180,14725.56,Debit Card,West
+ORD00331,2025-07-05,CUST0129,Patricia Cherry,37,Female,Delhi,Telangana,P607,T-Shirt,Clothing,1,7398,7398,808.42,Credit Card,East
+ORD00332,2025-07-25,CUST0148,Tracy Jones,47,Male,Mumbai,Karnataka,P681,Lamp,Home,4,29008,116032,20042.93,Credit Card,West
+ORD00333,2024-08-14,CUST0122,John Morales,51,Male,Bengaluru,Telangana,P510,Shirt,Clothing,4,24978,99912,17825.37,Debit Card,South
+ORD00334,2025-10-18,CUST0221,Maria Gonzalez,55,Male,Bengaluru,Tamil Nadu,P846,Mouse,Electronics,2,15101,30202,6970.92,Credit Card,South
+ORD00335,2024-08-29,CUST0123,George Boyd,65,Female,Mumbai,Tamil Nadu,P282,Lamp,Home,2,26414,52828,12766.74,UPI,West
+ORD00336,2024-09-15,CUST0086,Rhonda Rojas,21,Female,Bengaluru,Karnataka,P516,Mouse,Electronics,3,32505,97515,11887.94,Credit Card,West
+ORD00337,2026-06-08,CUST0108,Maria Wilson,62,Female,Chennai,Karnataka,P185,Lamp,Home,4,45313,181252,45284.99,Credit Card,East
+ORD00338,2024-08-09,CUST0079,Mariah Young,64,Female,Mumbai,Tamil Nadu,P690,Shoes,Footwear,4,38430,153720,21879.82,Debit Card,East
+ORD00339,2025-01-26,CUST0172,Mary White,21,Male,Bengaluru,Telangana,P307,Headphones,Electronics,1,13485,13485,2502.61,Debit Card,North
+ORD00340,2025-04-24,CUST0135,Brandon Stevenson,22,Male,Mumbai,Tamil Nadu,P493,Monitor,Electronics,2,44846,89692,13121.78,Cash on Delivery,North
+ORD00341,2024-11-05,CUST0207,Christopher Dickerson,64,Female,Chennai,Karnataka,P891,Headphones,Electronics,2,16735,33470,7599.16,Debit Card,East
+ORD00342,2025-02-19,CUST0131,Michael Barr,30,Female,Mumbai,Delhi,P450,Chair,Home,4,6159,24636,4429.56,Credit Card,East
+ORD00343,2024-11-28,CUST0058,Tina Martin,50,Male,Mumbai,Karnataka,P132,Sneakers,Footwear,5,30211,151055,27949.28,Debit Card,South
+ORD00344,2025-01-12,CUST0083,Jordan Meadows,43,Female,Chennai,Delhi,P427,Monitor,Electronics,4,41028,164112,30073.61,Credit Card,West
+ORD00345,2025-06-03,CUST0082,Justin Gonzalez,46,Female,Chennai,Tamil Nadu,P610,Keyboard,Electronics,5,8254,41270,6907.77,Credit Card,West
+ORD00346,2026-05-29,CUST0222,Cody Nguyen,59,Female,Mumbai,Tamil Nadu,P888,Bottle,Home,3,20213,60639,6596.98,Debit Card,East
+ORD00347,2026-06-11,CUST0141,Natasha Barnett,47,Male,Hyderabad,Maharashtra,P765,Mouse,Electronics,3,3913,11739,640.21,Cash on Delivery,North
+ORD00348,2024-11-06,CUST0047,Bryan Fischer,18,Male,Bengaluru,Maharashtra,P510,Mouse,Electronics,4,5897,23588,4559.49,Cash on Delivery,East
+ORD00349,2026-01-29,CUST0127,Barbara Bell,38,Female,Mumbai,Karnataka,P217,Jeans,Clothing,3,8639,25917,1354.36,UPI,North
+ORD00350,2026-01-12,CUST0174,Stephen Mccarthy,29,Male,Hyderabad,Tamil Nadu,P150,Keyboard,Electronics,2,21697,43394,10761.07,Credit Card,East
+ORD00351,2025-01-23,CUST0230,Darin Dunn,41,Female,Chennai,Karnataka,P497,Jacket,Clothing,2,39780,79560,17433.56,UPI,South
+ORD00352,2026-01-13,CUST0152,Alexander Carr,35,Male,Mumbai,Tamil Nadu,P210,Sneakers,Footwear,2,36277,72554,15228.4,UPI,North
+ORD00353,2025-09-08,CUST0068,Daniel Miller,24,Female,Mumbai,Karnataka,P511,Sandals,Footwear,5,22003,110015,26756.93,Cash on Delivery,West
+ORD00354,2025-08-01,CUST0189,Dwayne Johnson,23,Female,Chennai,Karnataka,P703,Chair,Home,3,23657,70971,12964.09,UPI,East
+ORD00355,2025-06-02,CUST0229,Reginald Schmidt,25,Male,Bengaluru,Tamil Nadu,P399,Lamp,Home,5,20254,101270,19517.89,UPI,North
+ORD00356,2026-03-27,CUST0192,Michael Jacobs,64,Female,Bengaluru,Tamil Nadu,P188,Sandals,Footwear,2,15244,30488,3935.85,Debit Card,East
+ORD00357,2024-09-24,CUST0004,Donna Carpenter,36,Female,Delhi,Karnataka,P803,Headphones,Electronics,4,44017,176068,43221.54,UPI,North
+ORD00358,2024-11-05,CUST0012,Leslie Tyler,27,Male,Chennai,Delhi,P463,Headphones,Electronics,3,3829,11487,2081.64,Credit Card,North
+ORD00359,2024-09-05,CUST0227,Gregory Bell,21,Female,Mumbai,Delhi,P372,Chair,Home,5,47313,236565,43058.1,Credit Card,South
+ORD00360,2025-10-04,CUST0048,Donald Simmons,47,Male,Delhi,Tamil Nadu,P509,Bottle,Home,1,7014,7014,1303.28,Cash on Delivery,East
+ORD00361,2026-06-10,CUST0245,Meghan Green,63,Female,Chennai,Tamil Nadu,P333,Mouse,Electronics,3,24060,72180,11983.32,Debit Card,West
+ORD00362,2025-12-26,CUST0082,Mary Castillo,32,Male,Mumbai,Delhi,P852,Table,Home,2,23876,47752,6169.14,Cash on Delivery,East
+ORD00363,2025-07-09,CUST0208,Gary Hines,43,Male,Chennai,Maharashtra,P694,Laptop,Electronics,1,24053,24053,3719.62,UPI,North
+ORD00364,2025-05-24,CUST0044,Cathy Johnston,36,Female,Hyderabad,Maharashtra,P294,Sneakers,Footwear,5,17431,87155,12968.85,Credit Card,South
+ORD00365,2025-12-23,CUST0122,Fernando Davis,55,Male,Bengaluru,Delhi,P152,Table,Home,2,28570,57140,9548.43,UPI,East
+ORD00366,2025-09-17,CUST0011,Tammy Green,24,Female,Chennai,Delhi,P147,Chair,Home,1,47978,47978,11018.79,Credit Card,East
+ORD00367,2025-06-11,CUST0079,Thomas Hamilton,43,Female,Hyderabad,Karnataka,P179,Headphones,Electronics,2,17448,34896,4581.11,UPI,South
+ORD00368,2024-06-24,CUST0083,Shawn Perez,31,Female,Hyderabad,Maharashtra,P316,Sneakers,Footwear,5,7073,35365,4187.12,Credit Card,West
+ORD00369,2026-02-02,CUST0192,Kayla Kelly,25,Female,Bengaluru,Delhi,P733,Sneakers,Footwear,3,4468,13404,1138.75,Credit Card,East
+ORD00370,2024-10-16,CUST0068,Kevin Odom,36,Female,Bengaluru,Telangana,P506,Headphones,Electronics,5,45525,227625,38213.37,Credit Card,North
+ORD00371,2024-09-15,CUST0004,Sandra West,38,Male,Bengaluru,Delhi,P460,Bottle,Home,5,24407,122035,28549.12,UPI,North
+ORD00372,2024-12-04,CUST0222,Darrell Lee,58,Male,Mumbai,Karnataka,P921,Keyboard,Electronics,3,18756,56268,13268.85,Credit Card,South
+ORD00373,2025-08-07,CUST0169,Thomas Morgan,37,Female,Chennai,Maharashtra,P149,Sandals,Footwear,5,39682,198410,23838.13,Debit Card,North
+ORD00374,2026-01-23,CUST0148,Alan Collins,47,Female,Hyderabad,Telangana,P935,Lamp,Home,4,17395,69580,4780.99,Credit Card,North
+ORD00375,2025-08-12,CUST0104,Taylor Myers,58,Female,Mumbai,Karnataka,P636,Chair,Home,2,33192,66384,8947.71,Credit Card,North
+ORD00376,2024-11-08,CUST0248,Harold Wood,33,Female,Mumbai,Delhi,P322,Bottle,Home,1,31192,31192,6847.15,Cash on Delivery,West
+ORD00377,2026-04-05,CUST0250,Russell Benson,39,Male,Mumbai,Telangana,P417,Table,Home,5,9111,45555,5824.0,Cash on Delivery,West
+ORD00378,2026-06-11,CUST0204,Justin Perry,22,Male,Delhi,Tamil Nadu,P819,Sneakers,Footwear,4,23174,92696,18157.32,Debit Card,West
+ORD00379,2025-03-29,CUST0182,Mike Johnson,55,Female,Mumbai,Tamil Nadu,P784,Jacket,Clothing,3,4795,14385,1754.84,Debit Card,North
+ORD00380,2025-05-15,CUST0204,Sandy Hall,24,Female,Mumbai,Delhi,P710,Sneakers,Footwear,5,46257,231285,45443.26,UPI,South
+ORD00381,2024-07-09,CUST0123,Christopher Sandoval,49,Female,Mumbai,Delhi,P885,Laptop,Electronics,1,28438,28438,6555.76,Debit Card,East
+ORD00382,2024-09-16,CUST0228,Matthew Barrett,51,Female,Chennai,Tamil Nadu,P207,Keyboard,Electronics,1,27928,27928,6912.04,Credit Card,East
+ORD00383,2026-02-26,CUST0162,Megan House,63,Male,Hyderabad,Telangana,P377,Shoes,Footwear,1,26189,26189,2015.61,Debit Card,West
+ORD00384,2025-04-25,CUST0002,Valerie Haney,54,Female,Mumbai,Delhi,P664,T-Shirt,Clothing,5,24754,123770,20409.28,Cash on Delivery,West
+ORD00385,2024-12-29,CUST0207,Robert Nelson,56,Male,Chennai,Maharashtra,P335,Bottle,Home,2,38302,76604,10643.27,Cash on Delivery,North
+ORD00386,2025-11-09,CUST0007,Brian Dennis,65,Female,Hyderabad,Maharashtra,P673,Sneakers,Footwear,4,19161,76644,4860.29,Credit Card,North
+ORD00387,2026-02-16,CUST0135,Bernard Jones,42,Female,Chennai,Delhi,P268,Table,Home,3,35191,105573,23138.37,Debit Card,East
+ORD00388,2024-10-14,CUST0069,Brian Benson,43,Female,Mumbai,Telangana,P760,Jeans,Clothing,4,14680,58720,12893.13,UPI,South
+ORD00389,2026-05-19,CUST0092,Allen Duran,34,Female,Delhi,Tamil Nadu,P377,Table,Home,2,3129,6258,951.2,Debit Card,East
+ORD00390,2025-10-19,CUST0247,Matthew Maddox,33,Female,Bengaluru,Tamil Nadu,P761,Monitor,Electronics,4,20185,80740,5395.3,UPI,North
+ORD00391,2025-11-13,CUST0017,Michael Ellis,64,Male,Mumbai,Tamil Nadu,P180,Sandals,Footwear,4,10945,43780,10762.86,Debit Card,North
+ORD00392,2026-06-10,CUST0189,Frederick Roberts,32,Male,Chennai,Delhi,P388,Sneakers,Footwear,4,45842,183368,18131.43,Cash on Delivery,South
+ORD00393,2025-04-22,CUST0198,Madeline Mccormick,42,Female,Hyderabad,Delhi,P987,Jeans,Clothing,5,41156,205780,27938.02,UPI,North
+ORD00394,2025-03-13,CUST0093,Michael Walker,48,Female,Delhi,Karnataka,P325,Shirt,Clothing,5,13586,67930,4765.87,Debit Card,West
+ORD00395,2025-01-02,CUST0039,Rebecca Martinez,56,Male,Bengaluru,Karnataka,P888,Shoes,Footwear,4,41346,165384,10221.01,Cash on Delivery,South
+ORD00396,2024-06-27,CUST0094,Brian Cruz,23,Female,Hyderabad,Delhi,P221,Shoes,Footwear,3,4646,13938,1704.78,Debit Card,East
+ORD00397,2026-02-22,CUST0034,Dana Rivera,31,Male,Delhi,Maharashtra,P325,Shoes,Footwear,2,1640,3280,649.09,Cash on Delivery,North
+ORD00398,2024-06-23,CUST0086,Casey Dalton,49,Female,Hyderabad,Maharashtra,P303,Shoes,Footwear,2,10867,21734,3216.43,Debit Card,North
+ORD00399,2026-03-11,CUST0117,Willie Henson,21,Female,Chennai,Tamil Nadu,P251,Keyboard,Electronics,3,42964,128892,7803.48,Debit Card,North
+ORD00400,2024-10-27,CUST0009,Chelsea Michael,39,Male,Chennai,Maharashtra,P458,Shoes,Footwear,1,48681,48681,10468.25,Credit Card,South
+ORD00401,2025-04-28,CUST0030,Ellen Warren,54,Female,Bengaluru,Telangana,P412,Sandals,Footwear,1,35766,35766,6498.03,Credit Card,East
+ORD00402,2026-06-02,CUST0178,John Smith,34,Female,Bengaluru,Tamil Nadu,P946,Jacket,Clothing,3,11478,34434,2495.26,Credit Card,North
+ORD00403,2026-04-30,CUST0244,Oscar Watson,31,Female,Mumbai,Maharashtra,P905,Lamp,Home,3,31258,93774,5746.58,Cash on Delivery,North
+ORD00404,2024-12-01,CUST0124,Maria Austin,28,Female,Mumbai,Telangana,P584,Sneakers,Footwear,4,7689,30756,5854.54,Cash on Delivery,North
+ORD00405,2025-10-23,CUST0031,Katrina Martin,37,Male,Chennai,Telangana,P432,Shoes,Footwear,5,41336,206680,18844.51,Debit Card,South
+ORD00406,2026-02-04,CUST0008,Frances Clark,31,Male,Mumbai,Telangana,P777,Sandals,Footwear,2,37161,74322,15622.96,Cash on Delivery,North
+ORD00407,2024-08-17,CUST0064,Sara Jackson,60,Male,Mumbai,Delhi,P107,Sandals,Footwear,1,32605,32605,3839.49,Debit Card,West
+ORD00408,2025-09-14,CUST0052,Ronald Kennedy,53,Male,Chennai,Telangana,P286,Sneakers,Footwear,4,29934,119736,17874.58,Debit Card,North
+ORD00409,2025-08-03,CUST0060,Sandra Webb,25,Male,Hyderabad,Maharashtra,P123,Jacket,Clothing,1,41622,41622,5393.65,Cash on Delivery,North
+ORD00410,2025-05-31,CUST0083,Terry Estrada,54,Female,Bengaluru,Telangana,P343,Shoes,Footwear,2,3509,7018,617.28,Cash on Delivery,South
+ORD00411,2025-04-24,CUST0042,John Allen,60,Male,Delhi,Karnataka,P532,Sandals,Footwear,4,8775,35100,7090.87,Cash on Delivery,West
+ORD00412,2024-07-01,CUST0227,Dustin Mullins,28,Female,Delhi,Maharashtra,P607,Lamp,Home,4,49771,199084,34618.3,UPI,South
+ORD00413,2026-01-16,CUST0077,Maria Sanchez,34,Female,Bengaluru,Tamil Nadu,P297,Chair,Home,2,5646,11292,572.08,Cash on Delivery,West
+ORD00414,2026-06-18,CUST0165,Michelle Browning,61,Male,Hyderabad,Maharashtra,P937,Jacket,Clothing,2,43638,87276,14748.69,Cash on Delivery,East
+ORD00415,2026-02-14,CUST0058,Jacob Brown,65,Male,Delhi,Telangana,P448,Shirt,Clothing,4,28128,112512,23438.91,Debit Card,West
+ORD00416,2025-09-10,CUST0098,Gary Stevens,65,Male,Hyderabad,Karnataka,P636,Headphones,Electronics,5,9420,47100,4788.41,Cash on Delivery,East
+ORD00417,2025-02-16,CUST0125,Michael Blake,57,Male,Chennai,Telangana,P860,Lamp,Home,4,24690,98760,11086.7,Cash on Delivery,West
+ORD00418,2025-10-07,CUST0127,Matthew Diaz,64,Male,Mumbai,Tamil Nadu,P565,Shoes,Footwear,2,14210,28420,1963.35,UPI,South
+ORD00419,2026-05-18,CUST0014,David Williams,31,Male,Bengaluru,Maharashtra,P490,Jeans,Clothing,4,9635,38540,2461.24,Credit Card,West
+ORD00420,2026-03-18,CUST0198,Holly Lewis,44,Female,Mumbai,Maharashtra,P464,Table,Home,3,8672,26016,5230.29,UPI,East
+ORD00421,2024-10-01,CUST0036,Carrie Edwards,47,Male,Chennai,Telangana,P209,Lamp,Home,1,8919,8919,2053.13,Cash on Delivery,South
+ORD00422,2024-09-26,CUST0219,Amy Cook,34,Male,Delhi,Karnataka,P942,Sandals,Footwear,5,2581,12905,2284.79,Debit Card,East
+ORD00423,2025-10-17,CUST0097,Cheryl Jensen,54,Male,Hyderabad,Maharashtra,P559,Chair,Home,4,26885,107540,26535.11,Credit Card,South
+ORD00424,2024-08-17,CUST0099,Tracy Nelson,54,Female,Mumbai,Telangana,P717,Jacket,Clothing,3,4359,13077,1567.77,UPI,West
+ORD00425,2024-10-12,CUST0123,Alexander Ferguson,43,Female,Bengaluru,Tamil Nadu,P328,Mouse,Electronics,3,33722,101166,23442.82,Credit Card,North
+ORD00426,2025-06-07,CUST0180,Elizabeth Cochran,34,Male,Delhi,Telangana,P481,Jacket,Clothing,1,35759,35759,5987.01,Credit Card,West
+ORD00427,2025-09-13,CUST0078,Joan Mclean,51,Female,Bengaluru,Karnataka,P486,Shirt,Clothing,2,23213,46426,7448.76,Debit Card,North
+ORD00428,2026-05-03,CUST0050,Wendy Greer,43,Male,Hyderabad,Tamil Nadu,P694,Sneakers,Footwear,5,25415,127075,16043.09,Debit Card,South
+ORD00429,2024-12-01,CUST0197,John Meyers,24,Female,Hyderabad,Maharashtra,P761,Lamp,Home,4,29535,118140,17253.42,UPI,South
+ORD00430,2025-07-23,CUST0231,Tim Thornton,24,Male,Mumbai,Delhi,P548,Jacket,Clothing,3,27420,82260,8607.11,UPI,East
+ORD00431,2026-01-19,CUST0139,Mrs. Amber Romero,42,Female,Chennai,Telangana,P808,Jacket,Clothing,4,38822,155288,30736.21,Cash on Delivery,South
+ORD00432,2026-04-24,CUST0058,Christina Howard,32,Female,Mumbai,Karnataka,P961,Sneakers,Footwear,2,11062,22124,3479.97,UPI,North
+ORD00433,2024-07-19,CUST0143,Victoria Glass,50,Male,Mumbai,Karnataka,P275,Sneakers,Footwear,2,16257,32514,6569.41,Cash on Delivery,East
+ORD00434,2025-02-16,CUST0010,Lisa Brown,25,Male,Chennai,Delhi,P655,T-Shirt,Clothing,4,12475,49900,5286.74,Debit Card,West
+ORD00435,2024-11-28,CUST0014,Jordan Robinson,29,Male,Chennai,Maharashtra,P796,Keyboard,Electronics,3,18980,56940,8875.94,UPI,East
+ORD00436,2026-03-21,CUST0017,Matthew Hopkins,59,Female,Bengaluru,Delhi,P305,Table,Home,1,15416,15416,3329.72,Cash on Delivery,North
+ORD00437,2025-11-29,CUST0138,David Taylor,59,Male,Chennai,Maharashtra,P787,Laptop,Electronics,2,19848,39696,4770.99,Debit Card,West
+ORD00438,2025-09-15,CUST0122,Jason Bryant,38,Male,Chennai,Tamil Nadu,P175,Sandals,Footwear,4,14474,57896,3251.23,Debit Card,North
+ORD00439,2025-02-18,CUST0166,Nicholas Arnold,64,Female,Hyderabad,Maharashtra,P636,Headphones,Electronics,3,48521,145563,11285.24,Cash on Delivery,West
+ORD00440,2024-10-01,CUST0215,Melissa Martin,53,Female,Bengaluru,Delhi,P573,Sneakers,Footwear,4,7118,28472,3769.99,Credit Card,West
+ORD00441,2024-10-08,CUST0057,Gary Simmons,39,Male,Hyderabad,Tamil Nadu,P117,Jeans,Clothing,1,36796,36796,6006.21,Credit Card,South
+ORD00442,2024-09-01,CUST0056,Alex Logan,53,Male,Hyderabad,Maharashtra,P517,Sandals,Footwear,4,28237,112948,19105.61,Credit Card,West
+ORD00443,2025-07-29,CUST0098,Tasha Anderson,58,Male,Chennai,Telangana,P193,Bottle,Home,4,2609,10436,1781.1,Debit Card,South
+ORD00444,2025-11-09,CUST0164,Wesley Williams,62,Female,Mumbai,Tamil Nadu,P258,T-Shirt,Clothing,5,43381,216905,21865.3,Credit Card,West
+ORD00445,2026-03-02,CUST0068,Nicholas Vang,31,Female,Mumbai,Maharashtra,P375,Shirt,Clothing,4,32835,131340,16515.86,UPI,East
+ORD00446,2025-06-16,CUST0165,Joshua Peters,60,Female,Bengaluru,Telangana,P669,T-Shirt,Clothing,5,4875,24375,4365.12,Credit Card,South
+ORD00447,2024-10-10,CUST0235,Joshua Fuller,57,Female,Delhi,Karnataka,P823,Laptop,Electronics,2,33519,67038,14805.06,Credit Card,South
+ORD00448,2025-06-28,CUST0207,Elizabeth Fernandez,48,Male,Chennai,Maharashtra,P850,Laptop,Electronics,4,15695,62780,5198.21,UPI,South
+ORD00449,2026-03-09,CUST0030,Michael Delacruz,19,Male,Bengaluru,Karnataka,P989,Lamp,Home,5,46674,233370,41741.52,UPI,East
+ORD00450,2025-03-31,CUST0110,Roy Holland,40,Female,Chennai,Karnataka,P756,Sneakers,Footwear,3,37836,113508,18552.04,Cash on Delivery,South
+ORD00451,2025-08-15,CUST0122,Stephanie Morris,44,Female,Bengaluru,Telangana,P201,Lamp,Home,5,25704,128520,10169.9,Cash on Delivery,West
+ORD00452,2024-12-22,CUST0079,Charles May,50,Male,Bengaluru,Telangana,P825,Jeans,Clothing,5,47877,239385,46131.51,Cash on Delivery,South
+ORD00453,2026-03-28,CUST0047,Walter Clark,63,Male,Delhi,Delhi,P872,Table,Home,1,19954,19954,3611.74,Credit Card,East
+ORD00454,2024-08-12,CUST0201,Claire Fisher,39,Female,Chennai,Delhi,P960,Chair,Home,4,12604,50416,2724.89,UPI,North
+ORD00455,2024-09-26,CUST0212,Michael Ramos,64,Female,Hyderabad,Tamil Nadu,P297,Bottle,Home,2,35336,70672,12662.95,UPI,East
+ORD00456,2024-10-12,CUST0041,Marie Harris,40,Female,Mumbai,Maharashtra,P885,T-Shirt,Clothing,1,40389,40389,9898.16,UPI,East
+ORD00457,2026-06-08,CUST0012,Norma Lam,20,Female,Hyderabad,Karnataka,P676,Shirt,Clothing,4,41627,166508,32988.95,Credit Card,North
+ORD00458,2026-01-17,CUST0021,Mark Boyd,51,Male,Delhi,Delhi,P841,Bottle,Home,3,40707,122121,27939.05,UPI,East
+ORD00459,2025-10-26,CUST0203,Donald Parker,19,Female,Hyderabad,Telangana,P689,Lamp,Home,1,28197,28197,2649.27,Debit Card,South
+ORD00460,2025-11-07,CUST0032,Mr. Michael Orr,36,Female,Chennai,Telangana,P811,Shoes,Footwear,4,24381,97524,20344.68,Credit Card,West
+ORD00461,2026-06-03,CUST0129,Mark Rodriguez,39,Female,Mumbai,Telangana,P254,Jeans,Clothing,5,12426,62130,5040.34,Debit Card,North
+ORD00462,2025-07-15,CUST0050,Michael Miller,33,Male,Delhi,Tamil Nadu,P237,Shoes,Footwear,4,21002,84008,19707.95,Cash on Delivery,West
+ORD00463,2026-06-09,CUST0087,Ms. Ariel Nicholson DDS,33,Male,Hyderabad,Karnataka,P310,Sandals,Footwear,4,38800,155200,16142.34,Credit Card,East
+ORD00464,2025-04-20,CUST0074,Katherine Chavez,34,Female,Chennai,Telangana,P537,Jacket,Clothing,2,15622,31244,2817.56,Cash on Delivery,North
+ORD00465,2025-02-27,CUST0196,Katherine Flores,23,Female,Mumbai,Maharashtra,P325,Mouse,Electronics,5,974,4870,243.83,Cash on Delivery,South
+ORD00466,2025-09-10,CUST0087,Jennifer Watson,42,Female,Delhi,Karnataka,P517,T-Shirt,Clothing,3,48842,146526,13299.68,Debit Card,West
+ORD00467,2026-03-19,CUST0018,Matthew Mclean,32,Male,Delhi,Delhi,P693,Headphones,Electronics,1,3985,3985,329.41,Debit Card,West
+ORD00468,2026-01-18,CUST0064,Tanner Powell,53,Male,Mumbai,Telangana,P464,Jacket,Clothing,5,20582,102910,7947.77,Debit Card,West
+ORD00469,2025-01-04,CUST0221,Jeffrey Downs,22,Female,Delhi,Delhi,P447,Sneakers,Footwear,1,30738,30738,5171.87,UPI,East
+ORD00470,2024-09-16,CUST0190,Rebecca Palmer,48,Female,Chennai,Telangana,P139,Table,Home,5,23676,118380,16906.4,UPI,South
+ORD00471,2024-06-29,CUST0191,Michelle Reed,22,Male,Hyderabad,Tamil Nadu,P973,Shoes,Footwear,3,5603,16809,2183.06,Cash on Delivery,West
+ORD00472,2025-08-30,CUST0153,Amy Walters,42,Male,Chennai,Karnataka,P406,T-Shirt,Clothing,5,45130,225650,54798.56,Credit Card,North
+ORD00473,2025-12-12,CUST0222,James David,46,Male,Delhi,Telangana,P862,Jeans,Clothing,3,24356,73068,16833.15,Cash on Delivery,West
+ORD00474,2025-08-18,CUST0141,Emily Hopkins,39,Male,Bengaluru,Telangana,P991,Headphones,Electronics,2,23765,47530,7653.39,Credit Card,East
+ORD00475,2024-06-23,CUST0065,Alexander Moore,54,Male,Bengaluru,Delhi,P816,Shoes,Footwear,2,28935,57870,11707.8,Credit Card,South
+ORD00476,2025-06-19,CUST0085,Franklin Thomas,46,Male,Bengaluru,Maharashtra,P304,T-Shirt,Clothing,4,13642,54568,7752.39,Cash on Delivery,East
+ORD00477,2026-05-14,CUST0210,Christopher Douglas,25,Male,Hyderabad,Tamil Nadu,P531,Jacket,Clothing,1,22224,22224,1779.87,Debit Card,West
+ORD00478,2026-02-17,CUST0213,Ronald Dixon,52,Male,Chennai,Telangana,P560,Chair,Home,2,3176,6352,565.7,Debit Card,East
+ORD00479,2024-07-26,CUST0204,Pamela Smith,48,Female,Hyderabad,Karnataka,P821,Lamp,Home,2,47805,95610,11781.75,Credit Card,East
+ORD00480,2024-11-10,CUST0247,Wyatt Palmer,39,Male,Delhi,Maharashtra,P524,Sneakers,Footwear,5,23399,116995,23664.23,UPI,South
+ORD00481,2025-11-12,CUST0088,Geoffrey Wallace,27,Female,Chennai,Telangana,P206,Chair,Home,2,33674,67348,4674.41,UPI,South
+ORD00482,2025-03-06,CUST0042,Erin Kemp,42,Male,Bengaluru,Delhi,P835,Jacket,Clothing,1,10708,10708,1454.29,Cash on Delivery,East
+ORD00483,2026-02-16,CUST0094,Miranda White,64,Male,Hyderabad,Maharashtra,P936,Shoes,Footwear,3,42512,127536,15645.34,Credit Card,South
+ORD00484,2024-08-22,CUST0233,Melinda Gordon,30,Male,Bengaluru,Karnataka,P148,Table,Home,4,29463,117852,17840.32,Debit Card,West
+ORD00485,2024-07-10,CUST0111,Aaron Best,33,Male,Chennai,Telangana,P937,Lamp,Home,1,2863,2863,413.78,Cash on Delivery,West
+ORD00486,2026-02-09,CUST0110,Benjamin Torres,22,Male,Chennai,Tamil Nadu,P448,Mouse,Electronics,3,26245,78735,17193.23,UPI,West
+ORD00487,2026-05-21,CUST0036,Mr. Samuel Valdez,64,Male,Hyderabad,Delhi,P789,Monitor,Electronics,3,16310,48930,10305.32,Cash on Delivery,East
+ORD00488,2026-04-23,CUST0038,Christine Murphy,52,Male,Bengaluru,Delhi,P141,Chair,Home,3,30960,92880,11527.25,Debit Card,West
+ORD00489,2025-09-22,CUST0133,Shelley Robinson,40,Male,Chennai,Maharashtra,P509,Keyboard,Electronics,5,46992,234960,13064.15,Cash on Delivery,North
+ORD00490,2025-05-24,CUST0046,Mary Hill,26,Male,Delhi,Tamil Nadu,P666,Jacket,Clothing,3,37299,111897,24171.99,Credit Card,North
+ORD00491,2025-02-18,CUST0066,Eileen Bailey,49,Female,Chennai,Tamil Nadu,P727,Shirt,Clothing,4,44836,179344,39360.78,Credit Card,East
+ORD00492,2026-05-03,CUST0106,Donna Williams,31,Male,Hyderabad,Maharashtra,P547,Jacket,Clothing,1,37378,37378,2273.53,Credit Card,West
+ORD00493,2024-09-21,CUST0069,Patrick Nunez,63,Female,Mumbai,Telangana,P496,Sandals,Footwear,5,21472,107360,20459.9,Credit Card,South
+ORD00494,2024-10-11,CUST0016,Katherine Payne,30,Male,Hyderabad,Maharashtra,P379,Sandals,Footwear,4,18987,75948,13137.18,Credit Card,North
+ORD00495,2026-06-19,CUST0244,Monique Stewart,37,Female,Delhi,Karnataka,P371,Headphones,Electronics,3,9799,29397,5409.24,Credit Card,North
+ORD00496,2024-07-04,CUST0130,Lisa Kelly,37,Male,Chennai,Karnataka,P793,Lamp,Home,2,10333,20666,4924.5,Debit Card,West
+ORD00497,2024-12-31,CUST0021,Michael Patel,31,Female,Chennai,Karnataka,P621,Laptop,Electronics,4,27151,108604,6646.5,UPI,North
+ORD00498,2025-02-28,CUST0225,Brandon Tyler,22,Female,Bengaluru,Karnataka,P941,Lamp,Home,4,44609,178436,14426.44,Credit Card,South
+ORD00499,2024-11-26,CUST0074,Alyssa Jones,40,Male,Delhi,Maharashtra,P448,Laptop,Electronics,2,6443,12886,808.25,Debit Card,South
+ORD00500,2024-08-28,CUST0157,Rebecca Davenport,59,Male,Chennai,Telangana,P997,Laptop,Electronics,1,8716,8716,1875.2,UPI,East
+ORD00501,2025-09-29,CUST0138,Catherine Hunt,56,Male,Hyderabad,Tamil Nadu,P484,Table,Home,1,37613,37613,6827.63,Cash on Delivery,East
+ORD00502,2024-12-09,CUST0063,Tony Bauer,32,Female,Hyderabad,Telangana,P500,T-Shirt,Clothing,2,49698,99396,18428.25,Credit Card,North
+ORD00503,2025-02-12,CUST0070,Tina Smith,44,Female,Mumbai,Delhi,P348,Jeans,Clothing,3,8595,25785,6398.11,Cash on Delivery,South
+ORD00504,2024-12-07,CUST0154,Martin Ramirez,34,Female,Delhi,Tamil Nadu,P420,Shoes,Footwear,3,2739,8217,1491.22,Credit Card,North
+ORD00505,2025-03-12,CUST0017,Allison Miller,45,Female,Hyderabad,Karnataka,P672,Sneakers,Footwear,3,46578,139734,10940.6,Credit Card,North
+ORD00506,2025-06-02,CUST0130,Rhonda Morgan,35,Male,Mumbai,Karnataka,P107,Sandals,Footwear,1,17534,17534,4373.28,Credit Card,East
+ORD00507,2025-10-24,CUST0106,Kim Sanchez,22,Female,Bengaluru,Tamil Nadu,P988,T-Shirt,Clothing,2,29852,59704,3442.75,Credit Card,West
+ORD00508,2024-10-02,CUST0127,David Ramirez,32,Male,Bengaluru,Tamil Nadu,P436,T-Shirt,Clothing,1,21204,21204,3228.73,Credit Card,South
+ORD00509,2025-03-27,CUST0166,Jerry Morrison,19,Female,Hyderabad,Maharashtra,P362,Mouse,Electronics,3,17335,52005,10769.77,UPI,North
+ORD00510,2025-05-10,CUST0021,Paul Davila,25,Male,Bengaluru,Delhi,P871,Sneakers,Footwear,5,15602,78010,9430.49,Cash on Delivery,South
+ORD00511,2025-04-24,CUST0037,Daniel Davis,61,Male,Delhi,Maharashtra,P737,Shirt,Clothing,5,21827,109135,26903.33,Debit Card,South
+ORD00512,2024-12-23,CUST0150,Kelsey Walker,61,Male,Bengaluru,Karnataka,P636,Jacket,Clothing,5,21963,109815,7464.36,UPI,North
+ORD00513,2026-06-14,CUST0206,Yvonne Schroeder,35,Male,Chennai,Telangana,P492,Bottle,Home,4,20508,82032,11674.23,Debit Card,West
+ORD00514,2024-10-24,CUST0196,Theresa Drake,48,Female,Delhi,Karnataka,P403,Bottle,Home,1,2728,2728,649.07,Cash on Delivery,West
+ORD00515,2026-05-22,CUST0239,Michael Sellers,43,Female,Bengaluru,Tamil Nadu,P416,Mouse,Electronics,4,28243,112972,14494.43,Credit Card,North
+ORD00516,2024-10-03,CUST0149,Steven Foster,52,Male,Hyderabad,Delhi,P783,Monitor,Electronics,1,31101,31101,6975.69,Cash on Delivery,South
+ORD00517,2025-01-15,CUST0135,Eugene Yang,45,Female,Chennai,Karnataka,P981,Laptop,Electronics,5,7174,35870,7319.55,Credit Card,West
+ORD00518,2026-04-29,CUST0210,Paul Richardson,39,Female,Mumbai,Tamil Nadu,P282,Bottle,Home,3,21527,64581,6353.47,UPI,East
+ORD00519,2026-05-19,CUST0052,Joel Booker,61,Male,Mumbai,Karnataka,P495,Lamp,Home,1,545,545,98.16,UPI,West
+ORD00520,2025-11-13,CUST0210,Caitlin Nelson,59,Female,Hyderabad,Telangana,P155,Chair,Home,5,32921,164605,30541.01,Credit Card,East
+ORD00521,2025-06-09,CUST0165,Rebecca Gibson DDS,49,Female,Hyderabad,Telangana,P256,Sneakers,Footwear,2,28555,57110,12292.77,Debit Card,West
+ORD00522,2025-05-12,CUST0120,Ashley Haas,39,Female,Bengaluru,Telangana,P331,T-Shirt,Clothing,1,19428,19428,3492.88,Cash on Delivery,East
+ORD00523,2026-02-15,CUST0239,Jonathan Dominguez,25,Female,Hyderabad,Karnataka,P990,Bottle,Home,3,35959,107877,26272.49,Credit Card,East
+ORD00524,2024-08-11,CUST0123,Crystal Smith,44,Female,Bengaluru,Tamil Nadu,P609,Mouse,Electronics,1,1939,1939,260.57,Credit Card,North
+ORD00525,2024-12-25,CUST0195,Michael Simmons,18,Male,Mumbai,Delhi,P393,Keyboard,Electronics,1,26758,26758,6554.92,Debit Card,North
+ORD00526,2024-09-30,CUST0075,Whitney Hernandez,45,Female,Mumbai,Tamil Nadu,P278,Headphones,Electronics,2,9684,19368,2162.99,Debit Card,North
+ORD00527,2024-11-27,CUST0128,Virginia Johnson,20,Female,Chennai,Karnataka,P385,Keyboard,Electronics,2,19242,38484,9007.79,Credit Card,East
+ORD00528,2025-05-05,CUST0038,Ashley Thornton,35,Female,Bengaluru,Telangana,P659,Sandals,Footwear,5,4783,23915,2333.17,UPI,North
+ORD00529,2025-06-23,CUST0051,Heidi Wright,41,Male,Chennai,Tamil Nadu,P721,Jacket,Clothing,3,16048,48144,4328.33,Credit Card,North
+ORD00530,2025-12-01,CUST0082,Robert Fields,49,Male,Bengaluru,Delhi,P154,Jacket,Clothing,2,32948,65896,5678.27,UPI,East
+ORD00531,2024-08-20,CUST0197,Elizabeth Meadows,65,Female,Hyderabad,Delhi,P284,Laptop,Electronics,2,5920,11840,955.48,Cash on Delivery,East
+ORD00532,2026-06-03,CUST0042,Mark Ramos,39,Female,Bengaluru,Telangana,P379,Headphones,Electronics,1,22371,22371,1185.0,Debit Card,West
+ORD00533,2025-01-12,CUST0134,Michelle Phillips,61,Male,Mumbai,Delhi,P672,Headphones,Electronics,1,46568,46568,10709.07,Credit Card,West
+ORD00534,2026-01-30,CUST0097,Jeff Rosales,33,Female,Mumbai,Telangana,P622,Bottle,Home,3,8000,24000,5437.73,Debit Card,North
+ORD00535,2024-07-08,CUST0133,Amy Johnson,18,Female,Mumbai,Delhi,P725,Monitor,Electronics,3,38601,115803,21423.38,UPI,West
+ORD00536,2025-06-24,CUST0197,Zachary Nelson,63,Male,Chennai,Tamil Nadu,P680,Jeans,Clothing,5,19661,98305,11409.21,UPI,South
+ORD00537,2026-06-02,CUST0121,Michael Smith,28,Male,Mumbai,Telangana,P241,Table,Home,1,41852,41852,4786.32,UPI,North
+ORD00538,2025-09-27,CUST0128,Crystal Lopez,53,Male,Hyderabad,Tamil Nadu,P690,Sandals,Footwear,3,36941,110823,26377.25,Credit Card,South
+ORD00539,2025-01-21,CUST0193,Molly Walsh,64,Female,Delhi,Karnataka,P957,Sneakers,Footwear,3,5486,16458,2763.57,Credit Card,East
+ORD00540,2025-07-30,CUST0088,Tina Henry,39,Male,Bengaluru,Delhi,P265,Table,Home,1,7988,7988,1604.59,Cash on Delivery,East
+ORD00541,2025-11-15,CUST0236,Diane Smith,44,Female,Hyderabad,Telangana,P562,T-Shirt,Clothing,3,45357,136071,25335.53,Cash on Delivery,North
+ORD00542,2025-08-25,CUST0103,Jasmine Everett,63,Female,Hyderabad,Karnataka,P415,Jeans,Clothing,3,22292,66876,14545.36,UPI,North
+ORD00543,2024-10-19,CUST0122,Nicole Stokes,31,Female,Mumbai,Delhi,P569,Sandals,Footwear,2,40845,81690,15493.66,UPI,East
+ORD00544,2025-03-16,CUST0239,John Schwartz,51,Female,Mumbai,Karnataka,P545,Table,Home,1,34608,34608,7742.49,UPI,West
+ORD00545,2025-11-02,CUST0120,Vicki Martinez,33,Male,Chennai,Delhi,P570,Jacket,Clothing,4,39423,157692,28103.45,Debit Card,South
+ORD00546,2026-04-04,CUST0149,Scott Franco,59,Male,Mumbai,Telangana,P567,Monitor,Electronics,3,43785,131355,12975.68,UPI,South
+ORD00547,2025-05-01,CUST0081,Brian Gray,49,Male,Chennai,Karnataka,P291,Laptop,Electronics,2,46067,92134,8846.67,UPI,North
+ORD00548,2025-01-24,CUST0119,Michael Wilson,37,Male,Delhi,Telangana,P655,Table,Home,1,23435,23435,1610.74,Debit Card,East
+ORD00549,2025-07-05,CUST0084,Kimberly Griffin,29,Female,Mumbai,Maharashtra,P642,Mouse,Electronics,2,13574,27148,1743.77,Debit Card,North
+ORD00550,2026-03-11,CUST0136,James Watson,28,Female,Delhi,Delhi,P898,Keyboard,Electronics,2,31350,62700,7476.69,Debit Card,South
+ORD00551,2026-05-27,CUST0040,Shaun Gordon,36,Female,Delhi,Delhi,P828,Mouse,Electronics,4,24748,98992,17532.59,Cash on Delivery,West
+ORD00552,2024-10-16,CUST0241,Joshua Moyer,25,Male,Chennai,Karnataka,P374,Mouse,Electronics,3,47259,141777,19811.45,Debit Card,North
+ORD00553,2025-05-30,CUST0191,Shannon Taylor,21,Female,Bengaluru,Maharashtra,P830,Sneakers,Footwear,2,43849,87698,4400.14,UPI,East
+ORD00554,2024-12-05,CUST0081,Cindy Rodriguez,36,Female,Bengaluru,Maharashtra,P464,Keyboard,Electronics,4,32827,131308,8206.33,Cash on Delivery,South
+ORD00555,2025-05-10,CUST0136,John Allen,51,Male,Chennai,Tamil Nadu,P447,Sneakers,Footwear,4,30877,123508,28746.63,Debit Card,North
+ORD00556,2025-07-23,CUST0076,Scott Hampton,33,Female,Delhi,Karnataka,P437,Chair,Home,4,717,2868,591.55,Debit Card,East
+ORD00557,2024-09-02,CUST0220,Michael Peterson,23,Female,Mumbai,Tamil Nadu,P805,Jeans,Clothing,2,44960,89920,20397.48,Credit Card,East
+ORD00558,2025-12-16,CUST0017,Ann White,43,Male,Bengaluru,Tamil Nadu,P902,Lamp,Home,3,29005,87015,6330.17,UPI,West
+ORD00559,2024-07-29,CUST0102,Kevin Fuentes,37,Male,Mumbai,Delhi,P164,Shoes,Footwear,1,45333,45333,3093.38,Debit Card,West
+ORD00560,2024-08-01,CUST0091,Tina Mckay,63,Female,Bengaluru,Karnataka,P571,Jeans,Clothing,1,43048,43048,7897.51,Credit Card,North
+ORD00561,2025-01-07,CUST0245,Alexander Lewis,37,Male,Delhi,Delhi,P657,Sneakers,Footwear,3,20790,62370,15160.65,UPI,East
+ORD00562,2026-06-23,CUST0085,Katherine Simmons,37,Male,Mumbai,Tamil Nadu,P622,Bottle,Home,4,31631,126524,8517.51,Cash on Delivery,North
+ORD00563,2024-10-26,CUST0172,Robin Long,39,Male,Hyderabad,Telangana,P692,Mouse,Electronics,4,19666,78664,10223.49,Cash on Delivery,West
+ORD00564,2025-06-03,CUST0069,Mikayla Acosta,45,Female,Hyderabad,Maharashtra,P730,Table,Home,4,29095,116380,18433.01,Credit Card,North
+ORD00565,2026-05-03,CUST0055,Kristina Bush,48,Female,Bengaluru,Karnataka,P713,Table,Home,3,47901,143703,34305.55,Cash on Delivery,North
+ORD00566,2025-02-27,CUST0139,Dawn Vazquez,43,Male,Mumbai,Telangana,P514,Sandals,Footwear,4,41777,167108,25775.08,Debit Card,East
+ORD00567,2025-09-11,CUST0220,Sarah Williams,54,Male,Bengaluru,Maharashtra,P359,Chair,Home,4,7560,30240,3335.43,UPI,East
+ORD00568,2024-12-02,CUST0054,Shawn Garcia,48,Male,Chennai,Delhi,P594,Bottle,Home,2,14751,29502,6124.3,Debit Card,East
+ORD00569,2024-12-31,CUST0188,Michael Robinson,22,Female,Hyderabad,Telangana,P394,Jacket,Clothing,2,32215,64430,14113.08,Debit Card,North
+ORD00570,2025-03-10,CUST0129,Joseph Rodriguez,32,Male,Hyderabad,Tamil Nadu,P450,Sandals,Footwear,3,22774,68322,5196.06,Credit Card,South
+ORD00571,2024-09-04,CUST0048,Scott Park,26,Female,Chennai,Delhi,P747,Sandals,Footwear,3,4597,13791,2743.34,UPI,East
+ORD00572,2024-08-01,CUST0107,David Dunn,59,Male,Mumbai,Delhi,P984,Headphones,Electronics,3,16372,49116,3136.27,UPI,North
+ORD00573,2025-12-21,CUST0071,Robert Bullock,65,Male,Delhi,Karnataka,P792,Jeans,Clothing,2,46428,92856,5586.36,Debit Card,West
+ORD00574,2024-10-31,CUST0175,Jenna Dunn,32,Male,Delhi,Maharashtra,P963,Lamp,Home,4,46913,187652,11431.89,Debit Card,East
+ORD00575,2025-05-25,CUST0028,Rachel Huffman,27,Female,Mumbai,Karnataka,P343,Jacket,Clothing,4,10736,42944,3391.54,Cash on Delivery,East
+ORD00576,2024-10-17,CUST0217,Michael Padilla,62,Female,Bengaluru,Delhi,P121,Mouse,Electronics,3,36131,108393,13280.21,Cash on Delivery,South
+ORD00577,2024-12-09,CUST0043,Cheyenne Williams,48,Male,Hyderabad,Karnataka,P220,T-Shirt,Clothing,2,27975,55950,10181.98,Debit Card,South
+ORD00578,2026-02-23,CUST0244,Bianca Smith,59,Female,Mumbai,Maharashtra,P548,Table,Home,1,13568,13568,2035.53,Debit Card,North
+ORD00579,2025-08-10,CUST0148,Grace Snyder,51,Male,Mumbai,Tamil Nadu,P982,Table,Home,1,14921,14921,1081.72,Credit Card,North
+ORD00580,2026-04-26,CUST0103,Amy Kaufman MD,58,Female,Hyderabad,Telangana,P565,Shirt,Clothing,5,10025,50125,6156.49,Debit Card,West
+ORD00581,2024-08-08,CUST0117,Michael Hamilton,28,Female,Hyderabad,Delhi,P936,Chair,Home,3,24060,72180,16903.18,UPI,South
+ORD00582,2024-12-25,CUST0116,Joshua Clark,34,Male,Chennai,Telangana,P767,Monitor,Electronics,4,37139,148556,15442.67,Debit Card,South
+ORD00583,2024-08-22,CUST0180,Melissa Clark,60,Female,Mumbai,Karnataka,P185,Lamp,Home,5,16274,81370,19608.73,Credit Card,North
+ORD00584,2026-04-03,CUST0083,Kimberly Mercer,61,Male,Hyderabad,Delhi,P276,Shirt,Clothing,2,1055,2110,431.57,Debit Card,South
+ORD00585,2025-06-15,CUST0061,Meagan Franklin,27,Male,Chennai,Karnataka,P761,Headphones,Electronics,1,13289,13289,1811.0,Credit Card,South
+ORD00586,2024-07-11,CUST0219,Jared Johnson,32,Female,Chennai,Maharashtra,P520,Shoes,Footwear,3,17918,53754,11181.87,Cash on Delivery,North
+ORD00587,2024-10-19,CUST0147,Michael Kim,57,Male,Chennai,Karnataka,P325,Jeans,Clothing,2,18510,37020,3747.38,Debit Card,South
+ORD00588,2025-12-01,CUST0106,Jerry Nicholson,63,Male,Mumbai,Delhi,P689,Mouse,Electronics,4,7373,29492,5456.69,Credit Card,North
+ORD00589,2024-08-17,CUST0157,Robert Cabrera,23,Male,Delhi,Telangana,P460,Lamp,Home,1,15991,15991,1488.82,Cash on Delivery,North
+ORD00590,2025-01-26,CUST0130,Travis Davis,33,Male,Chennai,Tamil Nadu,P644,Sandals,Footwear,4,35676,142704,25644.78,Debit Card,East
+ORD00591,2025-02-13,CUST0206,Brandon Todd,42,Male,Bengaluru,Maharashtra,P162,Chair,Home,3,34431,103293,12583.78,Credit Card,North
+ORD00592,2025-02-08,CUST0249,Gina Peterson,64,Male,Hyderabad,Delhi,P766,Shirt,Clothing,5,47175,235875,45602.87,Credit Card,South
+ORD00593,2024-09-14,CUST0073,William Campbell,32,Female,Chennai,Tamil Nadu,P184,T-Shirt,Clothing,5,29258,146290,8569.06,Cash on Delivery,North
+ORD00594,2024-08-22,CUST0207,Vincent Shelton,63,Male,Hyderabad,Telangana,P464,Jeans,Clothing,4,20157,80628,11412.92,Cash on Delivery,East
+ORD00595,2025-09-11,CUST0108,Wendy Jones,59,Male,Bengaluru,Karnataka,P429,Headphones,Electronics,5,45028,225140,22803.07,Cash on Delivery,East
+ORD00596,2025-11-04,CUST0166,Adrian Schaefer,39,Female,Chennai,Telangana,P433,Keyboard,Electronics,5,12104,60520,11850.11,UPI,West
+ORD00597,2024-09-06,CUST0174,Carla Walker,38,Female,Chennai,Telangana,P135,Jacket,Clothing,1,41541,41541,2295.02,Credit Card,North
+ORD00598,2024-08-31,CUST0016,Rebecca Cuevas,34,Male,Bengaluru,Tamil Nadu,P224,Sandals,Footwear,1,33785,33785,5960.52,Cash on Delivery,West
+ORD00599,2024-12-19,CUST0017,David Black,43,Male,Chennai,Delhi,P883,Shoes,Footwear,2,3539,7078,938.47,Cash on Delivery,East
+ORD00600,2025-12-05,CUST0090,Kathryn Franklin,60,Female,Delhi,Delhi,P596,Sandals,Footwear,3,3668,11004,1775.6,Debit Card,North
+ORD00601,2025-06-10,CUST0024,Steven Young,65,Male,Mumbai,Telangana,P377,Shoes,Footwear,3,20672,62016,3139.33,UPI,North
+ORD00602,2026-05-12,CUST0193,Paul Jones,19,Female,Delhi,Tamil Nadu,P192,Sandals,Footwear,5,14685,73425,10967.85,UPI,South
+ORD00603,2026-05-16,CUST0121,Karla Smith,47,Female,Mumbai,Karnataka,P786,Shirt,Clothing,5,37365,186825,12175.39,Debit Card,West
+ORD00604,2024-08-22,CUST0151,William Mcbride,21,Male,Bengaluru,Tamil Nadu,P395,Jacket,Clothing,1,8494,8494,1113.06,Cash on Delivery,East
+ORD00605,2024-10-15,CUST0006,Phillip Williamson,34,Male,Mumbai,Delhi,P482,Sneakers,Footwear,1,19663,19663,4898.8,UPI,North
+ORD00606,2025-01-11,CUST0088,William Williamson,61,Male,Chennai,Delhi,P663,Table,Home,2,32846,65692,13246.27,Credit Card,East
+ORD00607,2025-05-30,CUST0121,April Andrews,41,Female,Delhi,Delhi,P471,Shirt,Clothing,3,29995,89985,10998.03,Credit Card,East
+ORD00608,2024-07-18,CUST0040,Katherine Robinson,46,Female,Chennai,Maharashtra,P302,Monitor,Electronics,2,18875,37750,6256.53,Cash on Delivery,North
+ORD00609,2025-04-08,CUST0123,Melissa Mccarthy,25,Female,Hyderabad,Telangana,P736,Table,Home,2,15601,31202,3912.42,Cash on Delivery,North
+ORD00610,2025-05-30,CUST0040,Dr. Olivia Williams,19,Male,Hyderabad,Tamil Nadu,P664,Jacket,Clothing,5,27527,137635,32299.49,UPI,South
+ORD00611,2025-02-01,CUST0157,Daniel Richards,39,Male,Delhi,Karnataka,P101,Monitor,Electronics,5,10506,52530,9965.57,Cash on Delivery,West
+ORD00612,2025-07-17,CUST0236,Nicholas Williams,23,Male,Hyderabad,Maharashtra,P305,Jacket,Clothing,1,6262,6262,1302.23,Credit Card,West
+ORD00613,2026-06-02,CUST0121,Diana Morales,51,Male,Delhi,Karnataka,P572,Bottle,Home,2,3010,6020,1017.7,Credit Card,East
+ORD00614,2025-11-08,CUST0130,Spencer Grant,47,Male,Delhi,Delhi,P388,Headphones,Electronics,4,47887,191548,35980.28,Debit Card,North
+ORD00615,2026-03-01,CUST0019,Michelle Hansen,18,Male,Chennai,Tamil Nadu,P624,Sandals,Footwear,3,8695,26085,1979.07,Cash on Delivery,South
+ORD00616,2025-04-09,CUST0202,Mrs. Brianna Hernandez,34,Male,Mumbai,Telangana,P339,Bottle,Home,5,20457,102285,16835.86,Cash on Delivery,West
+ORD00617,2026-02-06,CUST0094,Brenda Riley,33,Female,Chennai,Tamil Nadu,P848,Sneakers,Footwear,4,29631,118524,12705.69,Debit Card,East
+ORD00618,2025-02-11,CUST0199,Derek Mitchell,45,Female,Chennai,Telangana,P532,T-Shirt,Clothing,2,35856,71712,5279.2,Credit Card,North
+ORD00619,2025-01-08,CUST0166,Rachel Wise,29,Male,Bengaluru,Delhi,P285,T-Shirt,Clothing,1,9760,9760,736.38,Cash on Delivery,East
+ORD00620,2024-08-30,CUST0142,Alyssa Bennett,33,Female,Hyderabad,Karnataka,P777,Monitor,Electronics,1,34584,34584,8090.4,Debit Card,North
+ORD00621,2024-10-16,CUST0022,Daniel Wood,44,Female,Mumbai,Tamil Nadu,P595,Shoes,Footwear,3,5170,15510,2469.84,UPI,West
+ORD00622,2025-06-16,CUST0228,Katherine Villa,51,Female,Mumbai,Maharashtra,P647,Laptop,Electronics,4,4579,18316,2930.57,Cash on Delivery,West
+ORD00623,2025-03-03,CUST0136,Beth Anderson,25,Female,Chennai,Telangana,P991,Shoes,Footwear,3,5658,16974,1166.58,Cash on Delivery,North
+ORD00624,2025-07-09,CUST0119,Sharon Murray,60,Female,Mumbai,Delhi,P988,Lamp,Home,3,6659,19977,2846.59,UPI,South
+ORD00625,2025-11-16,CUST0098,Peter Durham,49,Male,Bengaluru,Telangana,P198,Shoes,Footwear,2,6698,13396,1524.75,Cash on Delivery,East
+ORD00626,2025-03-31,CUST0143,Justin Johnson,59,Male,Delhi,Tamil Nadu,P389,Shirt,Clothing,2,2371,4742,422.69,UPI,South
+ORD00627,2025-01-16,CUST0077,Nancy Delgado,63,Male,Chennai,Karnataka,P361,Jacket,Clothing,5,36375,181875,34998.31,Cash on Delivery,South
+ORD00628,2024-07-22,CUST0108,Linda Lawrence,41,Female,Delhi,Delhi,P331,Bottle,Home,2,39609,79218,7146.58,Cash on Delivery,East
+ORD00629,2024-09-22,CUST0122,Joel Norton,27,Male,Delhi,Karnataka,P609,Chair,Home,3,7233,21699,2368.33,Debit Card,North
+ORD00630,2026-03-22,CUST0220,Sarah Wright,36,Male,Chennai,Delhi,P130,Jeans,Clothing,2,20774,41548,9282.26,Cash on Delivery,North
+ORD00631,2025-01-21,CUST0100,Janet Gilmore,51,Male,Chennai,Tamil Nadu,P650,Lamp,Home,2,7935,15870,1759.52,Cash on Delivery,East
+ORD00632,2025-12-26,CUST0189,Benjamin Griffin,54,Female,Bengaluru,Delhi,P614,Bottle,Home,5,42803,214015,48200.16,Credit Card,West
+ORD00633,2026-03-22,CUST0243,Scott Roberts,37,Female,Delhi,Karnataka,P803,Shirt,Clothing,2,1087,2174,263.97,UPI,South
+ORD00634,2025-06-26,CUST0186,Nicole Simpson,62,Male,Mumbai,Delhi,P156,Sneakers,Footwear,1,28196,28196,6044.05,Credit Card,North
+ORD00635,2026-03-24,CUST0140,David Barnes,30,Male,Chennai,Karnataka,P520,Headphones,Electronics,3,31422,94266,17790.45,Cash on Delivery,North
+ORD00636,2025-08-30,CUST0136,Richard Nelson,56,Female,Bengaluru,Maharashtra,P616,Shoes,Footwear,1,18620,18620,2007.76,Debit Card,East
+ORD00637,2025-10-04,CUST0194,George Owens,52,Female,Mumbai,Maharashtra,P185,Mouse,Electronics,3,32984,98952,13800.62,UPI,North
+ORD00638,2024-06-24,CUST0076,Mary Long,50,Male,Mumbai,Tamil Nadu,P138,Chair,Home,2,22930,45860,8551.0,Cash on Delivery,North
+ORD00639,2025-03-15,CUST0048,Micheal Hernandez,56,Male,Mumbai,Telangana,P597,Bottle,Home,2,12110,24220,1263.19,Debit Card,South
+ORD00640,2025-12-19,CUST0185,Jasmine Clark,27,Female,Mumbai,Tamil Nadu,P328,Sandals,Footwear,4,43796,175184,27388.46,Debit Card,East
+ORD00641,2025-01-06,CUST0177,Laura Nelson,38,Male,Bengaluru,Tamil Nadu,P166,Keyboard,Electronics,4,26655,106620,13088.4,Credit Card,East
+ORD00642,2026-02-02,CUST0041,Danielle White,33,Male,Delhi,Karnataka,P237,Jacket,Clothing,2,27154,54308,10101.04,UPI,South
+ORD00643,2026-03-24,CUST0014,Travis Lane,58,Female,Mumbai,Tamil Nadu,P960,Lamp,Home,5,43919,219595,54310.83,Credit Card,West
+ORD00644,2024-12-31,CUST0032,Carolyn Griffith,19,Male,Chennai,Telangana,P966,Keyboard,Electronics,4,12935,51740,2966.17,Debit Card,South
+ORD00645,2024-11-06,CUST0096,Karen Lucero,60,Male,Mumbai,Tamil Nadu,P995,Bottle,Home,1,13748,13748,980.5,UPI,West
+ORD00646,2024-08-28,CUST0236,Maureen Carr,29,Male,Hyderabad,Tamil Nadu,P706,Mouse,Electronics,1,7423,7423,1043.64,Credit Card,North
+ORD00647,2025-09-08,CUST0203,Alexandria Lane,25,Female,Bengaluru,Telangana,P547,Sandals,Footwear,5,24853,124265,27958.4,Debit Card,South
+ORD00648,2026-05-07,CUST0081,Renee Jenkins,65,Female,Chennai,Delhi,P979,Sneakers,Footwear,3,2049,6147,1263.36,Debit Card,South
+ORD00649,2026-01-28,CUST0216,Marvin Bird,18,Female,Hyderabad,Karnataka,P495,Chair,Home,4,17721,70884,5162.13,UPI,West
+ORD00650,2026-05-08,CUST0093,Karen Hopkins,63,Female,Hyderabad,Maharashtra,P284,T-Shirt,Clothing,1,3069,3069,455.47,Credit Card,North
+ORD00651,2025-04-04,CUST0015,Antonio Bowman,34,Female,Hyderabad,Karnataka,P561,Jacket,Clothing,3,2206,6618,1158.8,Credit Card,East
+ORD00652,2026-01-26,CUST0177,James Rice,37,Male,Hyderabad,Karnataka,P309,Headphones,Electronics,4,8739,34956,4891.93,Debit Card,North
+ORD00653,2026-01-28,CUST0032,Kimberly Smith,64,Male,Bengaluru,Maharashtra,P485,Sneakers,Footwear,3,12562,37686,3291.54,UPI,East
+ORD00654,2024-11-16,CUST0221,Dennis Hansen,37,Female,Delhi,Maharashtra,P406,Lamp,Home,2,45337,90674,6160.11,Credit Card,South
+ORD00655,2025-09-11,CUST0003,Eugene Castaneda,41,Male,Delhi,Maharashtra,P260,Bottle,Home,5,30206,151030,17854.91,Credit Card,West
+ORD00656,2025-01-06,CUST0154,Cody Mooney,58,Female,Bengaluru,Delhi,P654,Bottle,Home,4,12878,51512,11613.98,Cash on Delivery,West
+ORD00657,2024-10-04,CUST0177,Jennifer Torres,54,Male,Chennai,Maharashtra,P519,Jeans,Clothing,5,14569,72845,17777.22,Debit Card,East
+ORD00658,2025-06-27,CUST0220,Tony Pierce,48,Male,Chennai,Tamil Nadu,P407,Keyboard,Electronics,4,29163,116652,25709.06,Cash on Delivery,North
+ORD00659,2025-10-23,CUST0105,Derek Massey,31,Female,Hyderabad,Maharashtra,P981,Keyboard,Electronics,3,43181,129543,10014.31,Debit Card,South
+ORD00660,2024-09-28,CUST0058,Christian Brady,32,Male,Mumbai,Maharashtra,P345,Monitor,Electronics,1,7830,7830,1301.54,Debit Card,East
+ORD00661,2025-03-22,CUST0214,Crystal Fuentes,63,Female,Mumbai,Tamil Nadu,P555,Shoes,Footwear,5,36373,181865,39556.64,Cash on Delivery,East
+ORD00662,2025-12-15,CUST0203,Dustin Morales,38,Male,Mumbai,Maharashtra,P841,Chair,Home,4,9542,38168,7131.23,Cash on Delivery,East
+ORD00663,2025-01-04,CUST0101,Abigail Cardenas,22,Female,Chennai,Delhi,P962,Shoes,Footwear,4,24506,98024,13291.1,Credit Card,East
+ORD00664,2025-11-08,CUST0125,George Spears,56,Male,Mumbai,Maharashtra,P252,T-Shirt,Clothing,3,15825,47475,5730.83,UPI,South
+ORD00665,2025-03-28,CUST0072,Kathleen Wilson,65,Male,Bengaluru,Telangana,P432,Bottle,Home,5,15038,75190,4154.2,Cash on Delivery,South
+ORD00666,2025-02-08,CUST0187,Natasha Sanchez,58,Female,Delhi,Delhi,P933,Bottle,Home,4,21145,84580,16752.73,Debit Card,East
+ORD00667,2025-02-11,CUST0150,Walter Reed,39,Female,Hyderabad,Telangana,P167,Sandals,Footwear,3,33189,99567,11008.26,UPI,West
+ORD00668,2025-01-03,CUST0052,Jennifer Ford,26,Female,Delhi,Delhi,P779,Shirt,Clothing,3,4020,12060,2916.1,UPI,East
+ORD00669,2025-10-07,CUST0105,John Cantu,55,Male,Hyderabad,Karnataka,P558,Table,Home,2,29808,59616,3825.55,Debit Card,North
+ORD00670,2024-08-24,CUST0221,Nicholas Clark,43,Male,Mumbai,Maharashtra,P646,Jacket,Clothing,1,21430,21430,4342.76,UPI,East
+ORD00671,2025-08-09,CUST0236,Devin Spencer,60,Female,Mumbai,Karnataka,P768,Mouse,Electronics,1,45370,45370,2658.75,UPI,North
+ORD00672,2026-02-14,CUST0051,Michael Lawrence,51,Female,Mumbai,Delhi,P415,Shirt,Clothing,1,5700,5700,373.46,Credit Card,South
+ORD00673,2025-04-20,CUST0063,Seth Thomas,31,Female,Mumbai,Tamil Nadu,P417,Headphones,Electronics,5,16801,84005,9212.5,Debit Card,East
+ORD00674,2025-01-02,CUST0057,Seth Wright,56,Male,Delhi,Maharashtra,P609,T-Shirt,Clothing,3,32348,97044,7319.73,Credit Card,South
+ORD00675,2025-05-05,CUST0107,Cheryl Garcia,20,Male,Bengaluru,Maharashtra,P805,Shoes,Footwear,4,47029,188116,18787.07,Credit Card,West
+ORD00676,2026-04-16,CUST0001,Jamie Paul,23,Male,Hyderabad,Delhi,P755,Table,Home,2,3059,6118,524.91,Cash on Delivery,East
+ORD00677,2025-12-28,CUST0124,Chloe Cox,22,Male,Chennai,Telangana,P451,Jeans,Clothing,4,28301,113204,17025.04,UPI,North
+ORD00678,2024-08-18,CUST0007,Jeremy Bernard,48,Male,Delhi,Tamil Nadu,P906,Jeans,Clothing,3,18785,56355,3403.33,Debit Card,South
+ORD00679,2025-06-15,CUST0144,Joshua Yang,21,Male,Mumbai,Delhi,P205,Monitor,Electronics,3,33080,99240,24348.26,UPI,West
+ORD00680,2026-04-01,CUST0119,Holly Murphy,59,Female,Mumbai,Tamil Nadu,P688,Keyboard,Electronics,1,14405,14405,1530.42,Credit Card,North
+ORD00681,2024-12-05,CUST0225,Cynthia Williams,23,Female,Delhi,Telangana,P209,Mouse,Electronics,3,30321,90963,6659.5,Cash on Delivery,North
+ORD00682,2026-02-16,CUST0046,David Howard,52,Female,Mumbai,Karnataka,P345,Shirt,Clothing,1,6785,6785,1580.26,Credit Card,East
+ORD00683,2026-01-17,CUST0091,Rachel Warren,29,Male,Delhi,Tamil Nadu,P600,Shoes,Footwear,4,22579,90316,18731.28,UPI,North
+ORD00684,2024-09-25,CUST0165,David Leach,54,Female,Mumbai,Karnataka,P664,Jeans,Clothing,2,41797,83594,5675.25,Credit Card,North
+ORD00685,2024-10-10,CUST0188,Richard Haynes,23,Female,Hyderabad,Maharashtra,P733,Headphones,Electronics,3,14347,43041,7904.9,UPI,North
+ORD00686,2026-04-26,CUST0123,Tyler Harrison,49,Female,Bengaluru,Maharashtra,P919,T-Shirt,Clothing,5,5519,27595,1408.47,UPI,East
+ORD00687,2025-09-10,CUST0196,Deborah Rivas,28,Male,Chennai,Delhi,P663,Keyboard,Electronics,2,40244,80488,18443.58,UPI,North
+ORD00688,2025-11-17,CUST0164,Edward Hill,46,Female,Delhi,Maharashtra,P278,Table,Home,1,11140,11140,1737.51,Cash on Delivery,West
+ORD00689,2025-10-13,CUST0141,Kristen Harris,50,Male,Delhi,Karnataka,P865,Jacket,Clothing,5,45176,225880,19804.5,UPI,North
+ORD00690,2024-10-08,CUST0103,Derek Boyle,64,Female,Bengaluru,Delhi,P394,Bottle,Home,5,17963,89815,13820.14,Credit Card,West
+ORD00691,2026-01-07,CUST0203,Jeremy Guerra,45,Female,Bengaluru,Tamil Nadu,P525,Chair,Home,2,24510,49020,7391.19,Debit Card,South
+ORD00692,2025-03-23,CUST0239,Savannah Martin,27,Male,Hyderabad,Telangana,P421,Shoes,Footwear,3,37811,113433,14634.38,Credit Card,East
+ORD00693,2026-02-23,CUST0027,Connor Pham,46,Female,Bengaluru,Maharashtra,P766,Sneakers,Footwear,4,2604,10416,2309.98,Credit Card,South
+ORD00694,2025-03-17,CUST0212,Lucas Evans,62,Female,Delhi,Tamil Nadu,P836,T-Shirt,Clothing,4,5797,23188,2157.6,UPI,North
+ORD00695,2025-09-11,CUST0247,Joseph Jordan,53,Female,Mumbai,Maharashtra,P464,T-Shirt,Clothing,4,2848,11392,972.11,Debit Card,North
+ORD00696,2025-07-07,CUST0154,Jason Pratt,57,Male,Mumbai,Delhi,P818,Sneakers,Footwear,1,9730,9730,2352.19,Cash on Delivery,South
+ORD00697,2026-02-19,CUST0036,Hunter Bryant,27,Female,Mumbai,Karnataka,P214,Jeans,Clothing,1,5721,5721,352.77,Cash on Delivery,South
+ORD00698,2025-09-08,CUST0232,Martin Graham,18,Female,Bengaluru,Telangana,P387,Jacket,Clothing,5,38794,193970,39466.51,Cash on Delivery,East
+ORD00699,2026-03-11,CUST0006,Thomas Gonzalez,32,Male,Mumbai,Tamil Nadu,P442,Headphones,Electronics,3,24955,74865,9558.41,Cash on Delivery,West
+ORD00700,2026-01-14,CUST0199,Holly Byrd,65,Female,Chennai,Delhi,P973,Shirt,Clothing,5,6331,31655,7308.36,Cash on Delivery,South
+ORD00701,2025-07-02,CUST0227,Jimmy Schwartz,36,Male,Bengaluru,Telangana,P864,Chair,Home,4,19510,78040,12317.94,Credit Card,West
+ORD00702,2024-10-29,CUST0243,Nicole Reynolds,29,Male,Hyderabad,Delhi,P580,T-Shirt,Clothing,2,44292,88584,15773.57,Debit Card,West
+ORD00703,2026-04-21,CUST0212,Rebecca Robinson,56,Female,Delhi,Delhi,P444,Headphones,Electronics,5,25526,127630,12537.11,UPI,South
+ORD00704,2025-06-11,CUST0083,Timothy Perkins,30,Male,Mumbai,Tamil Nadu,P490,Monitor,Electronics,4,15491,61964,9383.54,UPI,West
+ORD00705,2025-09-28,CUST0075,Jay Santiago,65,Female,Chennai,Karnataka,P588,Bottle,Home,5,36969,184845,41130.56,Credit Card,North
+ORD00706,2025-04-03,CUST0106,James Brown,56,Female,Delhi,Maharashtra,P733,Mouse,Electronics,5,43104,215520,49509.72,UPI,East
+ORD00707,2025-05-21,CUST0093,Anna Davis,18,Female,Mumbai,Telangana,P857,Shoes,Footwear,1,23104,23104,3687.95,Debit Card,West
+ORD00708,2024-08-10,CUST0126,Danielle Trujillo,49,Male,Mumbai,Telangana,P447,Headphones,Electronics,5,36591,182955,18070.75,UPI,East
+ORD00709,2024-10-20,CUST0002,Leslie Sullivan,63,Female,Chennai,Maharashtra,P742,Sandals,Footwear,1,45424,45424,8039.92,Credit Card,South
+ORD00710,2026-05-22,CUST0095,Rebecca Smith,58,Male,Mumbai,Tamil Nadu,P364,Bottle,Home,5,4492,22460,2617.88,Credit Card,South
+ORD00711,2026-03-27,CUST0243,Deborah Sanders,40,Female,Mumbai,Telangana,P874,Sandals,Footwear,4,10808,43232,8414.18,Cash on Delivery,North
+ORD00712,2024-08-07,CUST0048,Robert Thomas,37,Male,Chennai,Maharashtra,P990,T-Shirt,Clothing,1,36303,36303,3102.31,Credit Card,South
+ORD00713,2024-11-23,CUST0172,Leah Brown,30,Female,Chennai,Telangana,P700,Bottle,Home,5,3382,16910,3379.12,Credit Card,South
+ORD00714,2026-06-19,CUST0245,Kathryn Newton,29,Female,Mumbai,Telangana,P138,Lamp,Home,4,41689,166756,20716.69,Debit Card,North
+ORD00715,2026-01-02,CUST0019,John Williams,43,Female,Bengaluru,Tamil Nadu,P552,Jacket,Clothing,1,46237,46237,4581.23,Debit Card,West
+ORD00716,2026-03-10,CUST0154,Shelby Guzman,50,Male,Mumbai,Telangana,P188,Table,Home,4,11167,44668,3861.7,UPI,South
+ORD00717,2024-10-20,CUST0241,Matthew Carrillo,37,Female,Delhi,Delhi,P491,Table,Home,3,29356,88068,16065.02,Debit Card,East
+ORD00718,2026-06-23,CUST0175,Yesenia Rice,44,Male,Mumbai,Karnataka,P763,Laptop,Electronics,1,21913,21913,2214.34,Debit Card,South
+ORD00719,2025-05-10,CUST0243,Laura Jones,56,Female,Hyderabad,Delhi,P563,Jacket,Clothing,1,20978,20978,5001.54,Cash on Delivery,South
+ORD00720,2024-08-30,CUST0100,Michael Cochran,28,Male,Chennai,Telangana,P399,Sandals,Footwear,2,13189,26378,4936.77,UPI,East
+ORD00721,2025-03-14,CUST0231,Charles Thompson,37,Male,Chennai,Tamil Nadu,P581,Sandals,Footwear,3,44151,132453,26638.99,UPI,South
+ORD00722,2025-10-01,CUST0134,Sarah Rosales,41,Male,Bengaluru,Maharashtra,P551,Headphones,Electronics,1,25518,25518,1276.3,UPI,East
+ORD00723,2026-05-18,CUST0047,Nancy Mccoy,28,Female,Chennai,Delhi,P846,Shirt,Clothing,2,26888,53776,10478.15,UPI,East
+ORD00724,2024-07-06,CUST0122,Kathleen Allen,34,Female,Hyderabad,Tamil Nadu,P462,Sneakers,Footwear,5,10710,53550,9216.98,Credit Card,North
+ORD00725,2025-10-12,CUST0167,Brooke Moreno,49,Male,Chennai,Delhi,P476,Jacket,Clothing,1,25943,25943,1736.45,UPI,South
+ORD00726,2024-07-16,CUST0004,Christian Brewer,57,Female,Delhi,Delhi,P154,Jacket,Clothing,3,17054,51162,4524.9,Debit Card,West
+ORD00727,2025-12-23,CUST0227,William Mcdonald,63,Male,Bengaluru,Telangana,P398,Lamp,Home,2,1177,2354,176.21,Cash on Delivery,South
+ORD00728,2025-09-20,CUST0115,Charles Cervantes,22,Male,Mumbai,Maharashtra,P111,T-Shirt,Clothing,1,38343,38343,7873.03,Cash on Delivery,North
+ORD00729,2025-09-11,CUST0096,Sarah Neal,50,Male,Delhi,Karnataka,P463,Keyboard,Electronics,3,35717,107151,13452.43,Cash on Delivery,South
+ORD00730,2026-05-08,CUST0160,Anthony Vargas,58,Male,Delhi,Telangana,P781,Shoes,Footwear,2,48631,97262,21142.68,Debit Card,North
+ORD00731,2024-08-22,CUST0217,Thomas Petersen,55,Male,Delhi,Telangana,P382,T-Shirt,Clothing,1,42917,42917,8970.69,Cash on Delivery,South
+ORD00732,2024-10-24,CUST0243,Robert Butler,57,Female,Chennai,Telangana,P930,Laptop,Electronics,2,6811,13622,2237.55,Cash on Delivery,North
+ORD00733,2024-12-05,CUST0081,Jasmin Hubbard,52,Female,Mumbai,Tamil Nadu,P565,Bottle,Home,3,42024,126072,12266.24,UPI,North
+ORD00734,2025-11-05,CUST0024,Donald Escobar,60,Male,Bengaluru,Delhi,P118,Monitor,Electronics,2,37403,74806,9733.42,Cash on Delivery,West
+ORD00735,2026-03-07,CUST0181,Russell Mayer,24,Male,Delhi,Delhi,P184,Laptop,Electronics,2,6493,12986,1909.04,Credit Card,North
+ORD00736,2026-02-27,CUST0179,Erica Silva,50,Female,Bengaluru,Tamil Nadu,P346,Jacket,Clothing,1,28131,28131,6216.57,Credit Card,East
+ORD00737,2026-06-22,CUST0152,Laura Weaver,21,Female,Mumbai,Delhi,P232,Jacket,Clothing,2,45383,90766,13970.07,Debit Card,North
+ORD00738,2025-09-11,CUST0243,Robert Mcclain,41,Female,Mumbai,Telangana,P941,Shirt,Clothing,1,20664,20664,4111.39,Cash on Delivery,East
+ORD00739,2025-09-19,CUST0095,Monica Tanner,62,Male,Hyderabad,Telangana,P652,Sneakers,Footwear,5,7607,38035,3529.46,UPI,East
+ORD00740,2026-03-26,CUST0095,Chloe Townsend,47,Female,Hyderabad,Karnataka,P924,Shirt,Clothing,5,1492,7460,1032.68,UPI,South
+ORD00741,2025-07-02,CUST0143,Kylie Davis,30,Female,Bengaluru,Telangana,P358,Jacket,Clothing,2,40291,80582,17537.36,Credit Card,West
+ORD00742,2025-10-08,CUST0072,Mr. Robert Farrell DDS,63,Male,Hyderabad,Tamil Nadu,P925,Jeans,Clothing,5,7400,37000,2145.32,Cash on Delivery,West
+ORD00743,2025-11-08,CUST0236,Jesse Morris,45,Male,Hyderabad,Tamil Nadu,P625,Sandals,Footwear,5,25690,128450,19311.46,Cash on Delivery,West
+ORD00744,2025-12-04,CUST0052,Karen Shaw,25,Male,Chennai,Telangana,P921,Sneakers,Footwear,3,24889,74667,16698.34,Cash on Delivery,South
+ORD00745,2024-09-11,CUST0016,Isaac Johnson,33,Male,Mumbai,Tamil Nadu,P354,T-Shirt,Clothing,4,10041,40164,7191.73,Debit Card,West
+ORD00746,2025-11-06,CUST0133,Lori Cox,52,Female,Mumbai,Telangana,P341,Sneakers,Footwear,2,6922,13844,1665.43,Debit Card,West
+ORD00747,2025-07-14,CUST0033,Matthew Brooks,52,Male,Bengaluru,Delhi,P506,Keyboard,Electronics,2,30815,61630,6092.8,Cash on Delivery,South
+ORD00748,2025-05-22,CUST0138,Samantha Williams,47,Male,Hyderabad,Delhi,P292,Table,Home,1,29973,29973,2599.67,Debit Card,East
+ORD00749,2025-07-05,CUST0057,Austin Moore,60,Male,Mumbai,Delhi,P254,Mouse,Electronics,5,16915,84575,18893.3,Credit Card,North
+ORD00750,2026-04-03,CUST0047,Nathaniel Wood,22,Female,Bengaluru,Telangana,P756,Table,Home,5,41989,209945,24120.16,Debit Card,North
+ORD00751,2024-07-19,CUST0236,Andrea Roberts,40,Female,Chennai,Telangana,P428,Shoes,Footwear,3,12001,36003,1987.93,UPI,North
+ORD00752,2025-11-23,CUST0042,Stephanie Larson,34,Female,Delhi,Telangana,P337,Sneakers,Footwear,1,23385,23385,5721.32,Debit Card,West
+ORD00753,2024-08-13,CUST0113,Patricia Carroll,32,Female,Chennai,Maharashtra,P277,Sneakers,Footwear,4,36090,144360,34021.34,Credit Card,East
+ORD00754,2025-07-19,CUST0042,Kristina Reed,51,Female,Bengaluru,Karnataka,P188,Shoes,Footwear,3,6809,20427,2711.64,Credit Card,West
+ORD00755,2025-10-18,CUST0235,Cheryl Potter,21,Male,Mumbai,Telangana,P304,Shirt,Clothing,1,43554,43554,8244.62,UPI,North
+ORD00756,2025-12-27,CUST0094,Samuel Boyd,36,Female,Mumbai,Tamil Nadu,P202,Bottle,Home,4,15314,61256,7742.34,Debit Card,West
+ORD00757,2025-05-26,CUST0229,Mark Carrillo,37,Male,Chennai,Maharashtra,P387,Shoes,Footwear,3,4577,13731,2728.28,UPI,South
+ORD00758,2024-12-22,CUST0115,Andrew Peterson,33,Female,Delhi,Tamil Nadu,P694,Shirt,Clothing,2,45550,91100,8932.83,Cash on Delivery,East
+ORD00759,2025-05-19,CUST0039,Clifford Stewart,53,Female,Bengaluru,Tamil Nadu,P603,Table,Home,4,33451,133804,31964.91,Cash on Delivery,West
+ORD00760,2025-09-12,CUST0084,Erin Harper,58,Female,Bengaluru,Maharashtra,P104,Jeans,Clothing,5,31649,158245,13199.27,Cash on Delivery,South
+ORD00761,2024-11-06,CUST0119,Julia Solis,23,Female,Chennai,Maharashtra,P411,Sandals,Footwear,2,21019,42038,4335.9,Cash on Delivery,South
+ORD00762,2025-11-03,CUST0206,Jared Romero,25,Female,Chennai,Delhi,P930,Jeans,Clothing,1,36257,36257,4907.43,Debit Card,East
+ORD00763,2025-02-23,CUST0002,Eugene Obrien,23,Female,Delhi,Tamil Nadu,P580,Sandals,Footwear,2,8146,16292,3134.2,Debit Card,South
+ORD00764,2026-03-15,CUST0006,Alison Martin,48,Male,Bengaluru,Karnataka,P903,Shoes,Footwear,2,48302,96604,12309.47,Debit Card,East
+ORD00765,2026-03-18,CUST0151,Sarah Hogan,39,Male,Mumbai,Maharashtra,P991,Sandals,Footwear,5,36245,181225,18276.43,Cash on Delivery,East
+ORD00766,2025-07-12,CUST0129,Tanya Mills,45,Female,Hyderabad,Maharashtra,P385,Headphones,Electronics,3,35039,105117,7539.75,Debit Card,South
+ORD00767,2025-02-03,CUST0023,Angel Smith,40,Male,Bengaluru,Maharashtra,P331,Jacket,Clothing,3,39109,117327,23728.76,Credit Card,West
+ORD00768,2025-11-20,CUST0124,Briana Phillips,32,Female,Mumbai,Karnataka,P552,Laptop,Electronics,1,35407,35407,6706.73,UPI,North
+ORD00769,2026-04-24,CUST0247,Thomas Cole,40,Female,Mumbai,Maharashtra,P935,Mouse,Electronics,3,8178,24534,3397.57,Debit Card,East
+ORD00770,2025-11-23,CUST0170,Sarah Abbott,19,Female,Hyderabad,Maharashtra,P711,Mouse,Electronics,4,26350,105400,25322.73,Credit Card,North
+ORD00771,2026-04-22,CUST0205,James Johnson,32,Female,Mumbai,Delhi,P837,Sandals,Footwear,4,19751,79004,19515.76,Debit Card,West
+ORD00772,2025-04-20,CUST0087,Jennifer Montoya,59,Female,Mumbai,Maharashtra,P904,Sandals,Footwear,5,38749,193745,33523.03,UPI,North
+ORD00773,2025-07-15,CUST0059,Pam Rodriguez,18,Male,Mumbai,Karnataka,P563,Keyboard,Electronics,1,42634,42634,3452.25,Credit Card,West
+ORD00774,2024-08-03,CUST0098,Marcia Scott,44,Female,Chennai,Telangana,P431,Sandals,Footwear,5,45510,227550,29996.13,Credit Card,West
+ORD00775,2025-08-31,CUST0052,Arthur Gutierrez,27,Male,Bengaluru,Tamil Nadu,P796,Sneakers,Footwear,3,18212,54636,12033.44,Cash on Delivery,North
+ORD00776,2025-03-22,CUST0064,Michael Brady,62,Female,Mumbai,Telangana,P984,Laptop,Electronics,5,48964,244820,47025.94,UPI,North
+ORD00777,2026-03-26,CUST0052,Rickey Wade,53,Female,Chennai,Telangana,P778,Shirt,Clothing,1,1143,1143,155.36,Cash on Delivery,North
+ORD00778,2025-12-04,CUST0056,James Perry,22,Male,Delhi,Delhi,P598,Sandals,Footwear,3,42291,126873,24555.47,Debit Card,East
+ORD00779,2025-10-09,CUST0228,Michael Rivers,40,Female,Chennai,Telangana,P335,Table,Home,5,48678,243390,42613.63,Debit Card,East
+ORD00780,2025-03-20,CUST0123,Jennifer Martin,52,Male,Hyderabad,Delhi,P261,Mouse,Electronics,3,36690,110070,22416.06,Cash on Delivery,East
+ORD00781,2025-06-15,CUST0217,Jerry Simmons,46,Female,Mumbai,Tamil Nadu,P539,Mouse,Electronics,3,21638,64914,11436.9,UPI,West
+ORD00782,2024-11-06,CUST0209,Christie Wang,32,Male,Chennai,Tamil Nadu,P967,T-Shirt,Clothing,3,31614,94842,14143.6,UPI,North
+ORD00783,2024-11-11,CUST0049,Phillip Campbell,36,Male,Chennai,Karnataka,P619,Laptop,Electronics,3,17030,51090,6590.81,Debit Card,South
+ORD00784,2025-03-15,CUST0128,Luis Martinez,60,Male,Hyderabad,Maharashtra,P230,Shoes,Footwear,4,9964,39856,9096.08,Cash on Delivery,North
+ORD00785,2025-11-18,CUST0021,Jessica Campbell,38,Female,Mumbai,Maharashtra,P419,Chair,Home,2,36196,72392,5011.51,UPI,East
+ORD00786,2024-12-17,CUST0167,Casey Hensley,20,Male,Bengaluru,Delhi,P270,Monitor,Electronics,2,39204,78408,10228.02,Debit Card,East
+ORD00787,2025-12-02,CUST0030,Jennifer Wilson,61,Female,Bengaluru,Delhi,P157,Monitor,Electronics,5,12245,61225,5966.22,Debit Card,North
+ORD00788,2024-07-30,CUST0119,Jackson Kaufman,18,Female,Mumbai,Delhi,P163,Laptop,Electronics,2,26032,52064,10918.11,Credit Card,West
+ORD00789,2024-06-23,CUST0018,Kelsey Vance,46,Female,Delhi,Maharashtra,P148,Laptop,Electronics,5,29890,149450,23935.67,Debit Card,East
+ORD00790,2025-01-05,CUST0193,Alicia Peters,29,Female,Mumbai,Karnataka,P994,Sneakers,Footwear,2,24907,49814,5435.26,UPI,West
+ORD00791,2025-10-27,CUST0158,Walter Wilson,39,Male,Mumbai,Tamil Nadu,P434,Bottle,Home,5,33574,167870,21619.65,Cash on Delivery,East
+ORD00792,2024-08-29,CUST0242,Chad Koch,29,Female,Mumbai,Delhi,P919,Keyboard,Electronics,4,33252,133008,9798.64,Credit Card,South
+ORD00793,2026-01-28,CUST0213,Angela Dunn,45,Female,Chennai,Delhi,P955,Shirt,Clothing,3,7690,23070,3045.33,UPI,West
+ORD00794,2024-07-29,CUST0219,Barbara Carpenter,40,Male,Delhi,Karnataka,P480,Keyboard,Electronics,2,3843,7686,1774.85,Credit Card,East
+ORD00795,2024-10-20,CUST0008,Mrs. Regina Newton,53,Male,Bengaluru,Delhi,P841,Monitor,Electronics,1,47162,47162,7110.11,UPI,South
+ORD00796,2025-03-18,CUST0220,Rodney Collins,39,Female,Mumbai,Maharashtra,P917,Sandals,Footwear,1,48135,48135,4312.07,Credit Card,West
+ORD00797,2026-03-22,CUST0152,Philip Lawson,48,Female,Delhi,Maharashtra,P205,T-Shirt,Clothing,2,27170,54340,9648.76,Credit Card,West
+ORD00798,2025-03-28,CUST0238,Frank Bell,29,Male,Chennai,Tamil Nadu,P491,Shirt,Clothing,1,17650,17650,1652.74,Credit Card,West
+ORD00799,2026-04-14,CUST0077,Priscilla Williams,42,Male,Mumbai,Tamil Nadu,P256,Sneakers,Footwear,4,34366,137464,13515.16,Cash on Delivery,South
+ORD00800,2025-04-06,CUST0111,Susan Rodriguez,42,Male,Chennai,Karnataka,P232,Monitor,Electronics,4,45181,180724,13013.22,Debit Card,East
+ORD00801,2025-04-29,CUST0185,Brianna Daniels,34,Female,Hyderabad,Karnataka,P920,Shirt,Clothing,2,9323,18646,3588.2,UPI,East
+ORD00802,2026-03-17,CUST0240,Kristina Everett,62,Female,Bengaluru,Telangana,P304,Laptop,Electronics,5,12938,64690,4725.07,Credit Card,West
+ORD00803,2025-02-24,CUST0165,Kristina Ford,33,Male,Delhi,Maharashtra,P910,Bottle,Home,4,866,3464,303.2,Debit Card,East
+ORD00804,2025-01-08,CUST0092,Jeremy Douglas,48,Male,Mumbai,Tamil Nadu,P530,Shirt,Clothing,1,26065,26065,6300.79,Credit Card,North
+ORD00805,2025-07-27,CUST0244,Albert Evans,49,Male,Bengaluru,Tamil Nadu,P836,Laptop,Electronics,1,6885,6885,932.25,Debit Card,East
+ORD00806,2024-11-21,CUST0102,Robin Romero MD,46,Male,Chennai,Karnataka,P891,Sneakers,Footwear,5,32003,160015,8235.91,Debit Card,West
+ORD00807,2025-09-08,CUST0135,Brian Santos,24,Female,Hyderabad,Maharashtra,P893,Jeans,Clothing,5,1486,7430,1480.14,Cash on Delivery,West
+ORD00808,2025-09-08,CUST0119,Christian Rollins,57,Female,Mumbai,Tamil Nadu,P261,Sandals,Footwear,3,38915,116745,27598.73,UPI,East
+ORD00809,2024-10-02,CUST0029,Laurie Yates,37,Male,Delhi,Delhi,P680,Shirt,Clothing,1,22157,22157,1110.54,UPI,South
+ORD00810,2025-10-07,CUST0172,Kathleen Leonard,29,Female,Mumbai,Karnataka,P207,Shoes,Footwear,3,26660,79980,12195.24,Debit Card,East
+ORD00811,2026-04-29,CUST0220,Sarah Jackson,19,Female,Delhi,Maharashtra,P102,Jeans,Clothing,4,37023,148092,16048.35,UPI,West
+ORD00812,2024-11-03,CUST0154,Andrew Young,57,Male,Chennai,Maharashtra,P811,Bottle,Home,2,619,1238,66.01,Cash on Delivery,West
+ORD00813,2026-06-12,CUST0069,Kimberly Moore,62,Male,Hyderabad,Telangana,P110,Keyboard,Electronics,1,13135,13135,2793.33,Cash on Delivery,South
+ORD00814,2025-11-11,CUST0102,Michelle Kennedy,19,Male,Bengaluru,Delhi,P974,T-Shirt,Clothing,3,21445,64335,11379.28,Credit Card,West
+ORD00815,2025-01-28,CUST0217,Christopher Stewart,29,Male,Hyderabad,Maharashtra,P507,Chair,Home,3,18810,56430,8172.46,Cash on Delivery,East
+ORD00816,2025-09-19,CUST0250,Patricia Larson,40,Male,Chennai,Telangana,P361,T-Shirt,Clothing,1,3381,3381,279.75,Cash on Delivery,North
+ORD00817,2024-12-06,CUST0024,Samuel Cook,25,Male,Hyderabad,Tamil Nadu,P308,Sneakers,Footwear,2,13282,26564,1475.21,Cash on Delivery,East
+ORD00818,2025-09-11,CUST0224,Pamela Jackson,54,Male,Bengaluru,Karnataka,P208,T-Shirt,Clothing,1,31052,31052,6545.99,Debit Card,East
+ORD00819,2026-05-02,CUST0149,Jeffrey Jacobs,21,Female,Mumbai,Tamil Nadu,P962,Sandals,Footwear,2,18931,37862,8051.83,Credit Card,South
+ORD00820,2026-01-15,CUST0128,Brenda Johnson,58,Female,Hyderabad,Tamil Nadu,P177,Shirt,Clothing,4,6408,25632,3718.66,Debit Card,West
+ORD00821,2024-07-02,CUST0087,Laura Jones,40,Female,Delhi,Delhi,P491,Table,Home,2,24780,49560,10317.67,Debit Card,West
+ORD00822,2026-01-08,CUST0201,Susan Riley,35,Female,Delhi,Maharashtra,P300,Jacket,Clothing,5,43896,219480,28296.06,UPI,East
+ORD00823,2025-03-17,CUST0207,Megan Olsen,25,Male,Chennai,Telangana,P302,T-Shirt,Clothing,2,17899,35798,2818.13,Credit Card,North
+ORD00824,2025-03-23,CUST0104,Melanie Phillips,26,Female,Delhi,Telangana,P897,Chair,Home,5,32815,164075,28811.69,Cash on Delivery,East
+ORD00825,2024-12-24,CUST0132,Joseph Anderson,27,Female,Delhi,Karnataka,P429,Table,Home,5,27162,135810,28679.33,UPI,South
+ORD00826,2026-01-19,CUST0244,Mr. Anthony Howard,37,Female,Mumbai,Telangana,P326,Mouse,Electronics,4,3310,13240,1283.97,UPI,North
+ORD00827,2024-07-18,CUST0053,Timothy White,36,Female,Chennai,Delhi,P933,Shirt,Clothing,3,19156,57468,10130.9,Credit Card,North
+ORD00828,2024-08-05,CUST0163,Alyssa Mcintyre,44,Male,Delhi,Delhi,P392,Laptop,Electronics,2,29849,59698,9382.45,Debit Card,South
+ORD00829,2025-06-08,CUST0123,Andrea Stafford,41,Male,Bengaluru,Karnataka,P545,Shoes,Footwear,1,25061,25061,4375.11,UPI,East
+ORD00830,2025-03-27,CUST0201,Jennifer Avery,23,Female,Mumbai,Maharashtra,P168,Laptop,Electronics,4,26637,106548,9454.61,UPI,South
+ORD00831,2026-02-23,CUST0196,Melissa Shea,38,Male,Delhi,Tamil Nadu,P109,Sneakers,Footwear,4,25981,103924,7062.26,Credit Card,South
+ORD00832,2026-06-22,CUST0232,Kevin Cordova,27,Male,Delhi,Tamil Nadu,P655,Chair,Home,5,3843,19215,4262.32,UPI,North
+ORD00833,2024-07-11,CUST0162,Gary Griffin,33,Female,Mumbai,Tamil Nadu,P967,T-Shirt,Clothing,1,19361,19361,3016.34,Debit Card,East
+ORD00834,2025-09-19,CUST0071,John Carson,50,Female,Chennai,Telangana,P966,Sneakers,Footwear,5,7068,35340,4425.03,Credit Card,North
+ORD00835,2026-05-18,CUST0236,Kara Berger,24,Male,Mumbai,Tamil Nadu,P863,Shoes,Footwear,5,34485,172425,27767.02,Debit Card,West
+ORD00836,2024-10-21,CUST0051,Matthew Wright,40,Male,Hyderabad,Delhi,P129,Bottle,Home,3,46514,139542,25337.45,UPI,South
+ORD00837,2026-01-24,CUST0146,Sara Bryant,50,Female,Chennai,Maharashtra,P903,Sneakers,Footwear,1,11932,11932,1874.37,UPI,North
+ORD00838,2026-01-16,CUST0223,David Villegas,64,Male,Bengaluru,Tamil Nadu,P900,Mouse,Electronics,3,41884,125652,25426.71,UPI,South
+ORD00839,2025-01-14,CUST0212,Toni Johnson,45,Male,Hyderabad,Maharashtra,P540,T-Shirt,Clothing,2,22324,44648,5882.26,Credit Card,East
+ORD00840,2026-04-10,CUST0052,Judith Cannon,43,Female,Hyderabad,Telangana,P187,Sneakers,Footwear,1,48557,48557,2744.02,Debit Card,South
+ORD00841,2025-03-02,CUST0015,Richard Wilson,60,Male,Mumbai,Tamil Nadu,P468,Lamp,Home,3,3952,11856,1744.72,UPI,North
+ORD00842,2025-08-04,CUST0131,Stephanie Brown,63,Male,Hyderabad,Karnataka,P681,Lamp,Home,3,17925,53775,8569.36,Cash on Delivery,North
+ORD00843,2025-03-11,CUST0211,Robin Mcintyre,60,Male,Delhi,Karnataka,P516,Jeans,Clothing,5,27150,135750,18940.14,Debit Card,North
+ORD00844,2026-03-01,CUST0235,Joshua Arnold,65,Female,Delhi,Karnataka,P818,Table,Home,1,49358,49358,7825.48,Credit Card,East
+ORD00845,2024-10-22,CUST0165,Christian Rios,45,Female,Delhi,Telangana,P706,Shirt,Clothing,5,1328,6640,363.19,UPI,West
+ORD00846,2026-03-12,CUST0080,David Miller MD,48,Male,Bengaluru,Delhi,P540,Bottle,Home,3,39059,117177,16256.79,UPI,West
+ORD00847,2026-06-20,CUST0104,Cheyenne Bennett,46,Male,Bengaluru,Telangana,P506,Keyboard,Electronics,1,14773,14773,942.71,Credit Card,South
+ORD00848,2026-06-09,CUST0195,Joshua Lewis,63,Female,Chennai,Karnataka,P955,Monitor,Electronics,1,41898,41898,10357.22,Credit Card,South
+ORD00849,2025-10-20,CUST0031,Mary Howell,37,Male,Chennai,Tamil Nadu,P387,Monitor,Electronics,5,978,4890,390.59,Cash on Delivery,South
+ORD00850,2025-05-09,CUST0217,Aaron Rice,63,Male,Hyderabad,Delhi,P355,Table,Home,4,3724,14896,3304.12,UPI,South
+ORD00851,2026-03-27,CUST0230,Tina Rivera,52,Female,Bengaluru,Tamil Nadu,P460,Lamp,Home,1,18750,18750,2337.88,Debit Card,East
+ORD00852,2025-09-30,CUST0053,Raven Robinson,56,Male,Mumbai,Tamil Nadu,P834,T-Shirt,Clothing,1,9193,9193,2273.85,UPI,West
+ORD00853,2024-06-28,CUST0245,Julie Bennett,41,Male,Mumbai,Telangana,P360,Lamp,Home,4,10734,42936,4153.38,Credit Card,West
+ORD00854,2025-02-09,CUST0149,Maurice Smith,62,Female,Bengaluru,Tamil Nadu,P624,Sandals,Footwear,1,45118,45118,8213.33,UPI,North
+ORD00855,2025-11-10,CUST0169,Patrick Williams,40,Female,Hyderabad,Tamil Nadu,P502,Keyboard,Electronics,5,12869,64345,13261.09,Cash on Delivery,South
+ORD00856,2026-06-13,CUST0190,Christopher Gilmore,63,Female,Delhi,Maharashtra,P523,Table,Home,2,18928,37856,8372.85,Debit Card,North
+ORD00857,2025-10-28,CUST0236,Nicole Wade,54,Male,Bengaluru,Tamil Nadu,P967,Sneakers,Footwear,5,4727,23635,1198.92,Cash on Delivery,North
+ORD00858,2024-11-21,CUST0161,Alicia Ho,37,Male,Chennai,Telangana,P859,Lamp,Home,2,7220,14440,3588.37,Cash on Delivery,North
+ORD00859,2025-06-17,CUST0013,Edward Taylor,28,Male,Bengaluru,Maharashtra,P566,Sneakers,Footwear,3,22783,68349,7249.43,UPI,East
+ORD00860,2025-07-21,CUST0132,Mark Shannon,29,Female,Delhi,Karnataka,P115,Headphones,Electronics,2,18828,37656,7017.38,Cash on Delivery,West
+ORD00861,2025-11-12,CUST0049,Regina Miller,59,Female,Chennai,Maharashtra,P203,Laptop,Electronics,1,31286,31286,5182.35,Credit Card,West
+ORD00862,2025-09-30,CUST0070,Sarah Perez,31,Male,Chennai,Delhi,P665,Bottle,Home,1,13108,13108,2453.89,Cash on Delivery,North
+ORD00863,2025-10-09,CUST0161,Joe Jackson,39,Male,Delhi,Maharashtra,P922,Lamp,Home,5,39271,196355,35483.0,Credit Card,West
+ORD00864,2026-01-18,CUST0018,Deborah Acosta,53,Female,Delhi,Tamil Nadu,P197,Keyboard,Electronics,1,8516,8516,1832.96,UPI,West
+ORD00865,2024-10-13,CUST0120,Stephanie Ray,46,Male,Hyderabad,Telangana,P185,Jacket,Clothing,1,34629,34629,7188.72,Cash on Delivery,South
+ORD00866,2024-07-20,CUST0247,Sarah Thomas,28,Female,Delhi,Karnataka,P232,Bottle,Home,4,43636,174544,37998.81,UPI,South
+ORD00867,2026-06-16,CUST0142,Mr. Riley Zavala,47,Female,Mumbai,Telangana,P321,Headphones,Electronics,5,22646,113230,11634.5,Debit Card,West
+ORD00868,2026-02-26,CUST0077,Jonathan Lucas,44,Female,Hyderabad,Delhi,P823,Laptop,Electronics,3,25185,75555,13500.55,Credit Card,South
+ORD00869,2026-04-28,CUST0146,Fred Carey,55,Male,Hyderabad,Delhi,P435,Shirt,Clothing,2,35965,71930,5930.65,Credit Card,North
+ORD00870,2025-01-22,CUST0076,Michael Butler,49,Male,Hyderabad,Karnataka,P954,Jeans,Clothing,1,11827,11827,1724.48,Debit Card,East
+ORD00871,2026-05-28,CUST0240,Jasmine Boyd,45,Female,Chennai,Tamil Nadu,P600,Monitor,Electronics,2,26390,52780,12565.54,UPI,South
+ORD00872,2025-08-09,CUST0082,Linda Williams,25,Female,Chennai,Tamil Nadu,P760,Table,Home,1,32092,32092,4418.79,Cash on Delivery,West
+ORD00873,2024-07-17,CUST0063,Sara Carson,45,Male,Mumbai,Delhi,P502,Keyboard,Electronics,4,24638,98552,20984.68,Cash on Delivery,South
+ORD00874,2025-08-25,CUST0086,Kayla Solis,56,Female,Chennai,Delhi,P134,Shirt,Clothing,5,7305,36525,5478.25,UPI,North
+ORD00875,2024-10-04,CUST0089,Timothy Newton,47,Male,Delhi,Telangana,P566,Laptop,Electronics,5,4591,22955,2112.12,Debit Card,West
+ORD00876,2025-08-16,CUST0005,Jennifer Roach,33,Male,Bengaluru,Telangana,P352,Headphones,Electronics,1,22311,22311,4585.06,Credit Card,West
+ORD00877,2024-10-02,CUST0034,Megan Wolf,45,Female,Hyderabad,Delhi,P432,Bottle,Home,2,17372,34744,3544.33,Debit Card,North
+ORD00878,2025-11-17,CUST0017,Michael Irwin,65,Female,Mumbai,Delhi,P825,Table,Home,2,44305,88610,5671.13,Credit Card,South
+ORD00879,2025-02-20,CUST0230,Julie Marshall,35,Female,Delhi,Delhi,P768,Chair,Home,3,38189,114567,13851.34,Credit Card,South
+ORD00880,2026-03-22,CUST0241,James Murray,19,Female,Mumbai,Telangana,P732,Table,Home,2,2939,5878,375.48,Debit Card,East
+ORD00881,2025-12-16,CUST0135,Pamela Rivers,37,Female,Chennai,Maharashtra,P798,Shoes,Footwear,3,29781,89343,5601.54,Debit Card,South
+ORD00882,2025-08-24,CUST0097,Michael Moore,51,Male,Hyderabad,Delhi,P594,Keyboard,Electronics,4,36134,144536,9085.19,UPI,West
+ORD00883,2024-10-05,CUST0214,Randall Hall,25,Male,Bengaluru,Telangana,P599,Table,Home,4,36094,144376,17973.55,Cash on Delivery,South
+ORD00884,2024-12-12,CUST0072,Zachary Campbell,44,Female,Hyderabad,Delhi,P142,Monitor,Electronics,3,32205,96615,19699.31,Credit Card,South
+ORD00885,2026-05-27,CUST0047,Kevin Chambers,55,Male,Chennai,Telangana,P815,Jeans,Clothing,2,42802,85604,16739.33,Cash on Delivery,West
+ORD00886,2025-09-26,CUST0211,Brenda Brooks,52,Male,Delhi,Delhi,P130,Jacket,Clothing,3,2977,8931,1249.62,Cash on Delivery,North
+ORD00887,2024-07-07,CUST0021,Jennifer Paul,38,Female,Bengaluru,Telangana,P578,Sneakers,Footwear,4,37687,150748,9514.17,Debit Card,North
+ORD00888,2025-08-10,CUST0130,John Bishop,58,Male,Chennai,Telangana,P253,Chair,Home,2,48258,96516,6837.54,Debit Card,North
+ORD00889,2025-09-29,CUST0147,Nicole Guerra,30,Female,Chennai,Tamil Nadu,P746,Shirt,Clothing,2,10865,21730,1660.61,Debit Card,West
+ORD00890,2025-09-10,CUST0021,Molly Patterson,35,Male,Bengaluru,Tamil Nadu,P765,Sneakers,Footwear,4,30946,123784,21235.41,Debit Card,West
+ORD00891,2025-12-05,CUST0096,William Clark,33,Female,Bengaluru,Delhi,P388,Shoes,Footwear,5,4429,22145,3922.27,Cash on Delivery,South
+ORD00892,2024-12-16,CUST0047,Ashley Montgomery,39,Male,Mumbai,Telangana,P537,Table,Home,2,31563,63126,13503.58,Cash on Delivery,South
+ORD00893,2024-07-25,CUST0136,Dr. Phillip Bates DDS,52,Male,Hyderabad,Tamil Nadu,P323,Lamp,Home,5,2332,11660,934.64,Debit Card,West
+ORD00894,2024-10-20,CUST0220,Stephen Freeman,48,Male,Bengaluru,Delhi,P995,Sneakers,Footwear,2,3571,7142,667.41,Credit Card,South
+ORD00895,2025-07-22,CUST0044,Jay Martin,24,Male,Delhi,Karnataka,P256,Chair,Home,4,30207,120828,12659.35,Credit Card,East
+ORD00896,2024-08-12,CUST0141,Dr. Kimberly Smith,26,Male,Bengaluru,Karnataka,P826,Jacket,Clothing,3,49939,149817,10783.59,Credit Card,North
+ORD00897,2024-11-14,CUST0078,Elizabeth Harmon,29,Male,Chennai,Delhi,P684,Sneakers,Footwear,5,24349,121745,22556.82,Cash on Delivery,West
+ORD00898,2024-09-03,CUST0031,Leslie Valenzuela,57,Male,Bengaluru,Delhi,P833,Mouse,Electronics,3,12057,36171,8864.86,Cash on Delivery,East
+ORD00899,2026-01-15,CUST0158,Kimberly Lee,50,Male,Bengaluru,Delhi,P416,Sandals,Footwear,1,2589,2589,505.63,UPI,West
+ORD00900,2024-11-21,CUST0249,Cheyenne Yu,18,Male,Delhi,Delhi,P650,Chair,Home,2,35669,71338,16826.7,Cash on Delivery,North
+ORD00901,2026-04-26,CUST0175,Emily Ward,45,Female,Hyderabad,Telangana,P818,Sandals,Footwear,5,42162,210810,35083.7,Cash on Delivery,East
+ORD00902,2025-03-30,CUST0061,Charles Cline,52,Male,Hyderabad,Telangana,P902,Table,Home,2,12088,24176,4787.0,UPI,East
+ORD00903,2024-10-22,CUST0146,Thomas Ramos,20,Female,Chennai,Karnataka,P191,Shirt,Clothing,4,32177,128708,17968.13,Credit Card,East
+ORD00904,2025-05-27,CUST0109,Richard Smith,27,Female,Delhi,Karnataka,P787,Jeans,Clothing,2,29510,59020,14521.32,Credit Card,West
+ORD00905,2026-03-07,CUST0151,Kerry Phillips,42,Female,Mumbai,Delhi,P668,Jacket,Clothing,3,35387,106161,26362.86,Credit Card,South
+ORD00906,2025-01-31,CUST0095,Daniel Fuller,26,Female,Mumbai,Delhi,P387,Laptop,Electronics,5,13177,65885,15432.66,Debit Card,East
+ORD00907,2024-09-28,CUST0009,Rachel Salas,51,Male,Mumbai,Maharashtra,P230,Sandals,Footwear,4,19693,78772,4051.82,UPI,West
+ORD00908,2024-09-14,CUST0222,Cynthia Campbell,32,Female,Delhi,Telangana,P390,Bottle,Home,2,12254,24508,1877.6,Credit Card,West
+ORD00909,2026-04-26,CUST0158,Christina Saunders,30,Male,Bengaluru,Telangana,P855,Sneakers,Footwear,5,8581,42905,5197.92,Credit Card,West
+ORD00910,2025-03-12,CUST0088,Seth Hayes,48,Female,Delhi,Karnataka,P216,Monitor,Electronics,3,7891,23673,4971.66,UPI,North
+ORD00911,2026-05-04,CUST0152,Victor Phillips,22,Male,Hyderabad,Karnataka,P482,Mouse,Electronics,4,22896,91584,6093.53,Credit Card,South
+ORD00912,2024-07-14,CUST0077,Sandra Lucas,24,Male,Mumbai,Maharashtra,P414,Shoes,Footwear,2,33158,66316,15127.98,UPI,East
+ORD00913,2025-05-14,CUST0175,Dillon Bradshaw,62,Female,Delhi,Tamil Nadu,P440,Shoes,Footwear,1,14228,14228,1711.53,Debit Card,South
+ORD00914,2026-04-10,CUST0156,Brian Watson,56,Male,Chennai,Karnataka,P720,Lamp,Home,1,19730,19730,2859.74,UPI,East
+ORD00915,2024-12-20,CUST0086,Sarah Roth,30,Male,Mumbai,Karnataka,P619,Keyboard,Electronics,1,32391,32391,6944.05,UPI,South
+ORD00916,2026-04-20,CUST0131,Michael Gomez,60,Male,Bengaluru,Telangana,P663,Shirt,Clothing,2,27477,54954,8318.15,Debit Card,West
+ORD00917,2025-05-09,CUST0048,Kristen Williams,58,Female,Mumbai,Tamil Nadu,P231,Jeans,Clothing,5,48052,240260,14591.1,UPI,East
+ORD00918,2025-03-10,CUST0079,Larry Wilson,60,Female,Delhi,Karnataka,P951,Laptop,Electronics,3,27148,81444,10642.88,UPI,South
+ORD00919,2026-06-07,CUST0055,Melissa Daugherty,55,Female,Chennai,Telangana,P324,T-Shirt,Clothing,1,32910,32910,5279.18,Debit Card,West
+ORD00920,2026-01-11,CUST0057,Eric Lopez,19,Male,Mumbai,Telangana,P634,Sneakers,Footwear,1,34204,34204,2354.95,UPI,East
+ORD00921,2025-12-20,CUST0205,Rodney Jones,31,Male,Mumbai,Delhi,P258,Laptop,Electronics,3,35758,107274,24604.17,Credit Card,West
+ORD00922,2026-03-15,CUST0029,Stephanie Morton,64,Male,Delhi,Telangana,P395,Shirt,Clothing,3,36709,110127,7369.43,Credit Card,North
+ORD00923,2025-07-25,CUST0048,Michelle Adams,22,Female,Chennai,Karnataka,P362,Monitor,Electronics,5,31511,157555,37674.4,Debit Card,North
+ORD00924,2026-01-23,CUST0068,Jessica Lewis,27,Female,Delhi,Delhi,P937,Jeans,Clothing,3,10249,30747,4363.47,UPI,North
+ORD00925,2025-07-31,CUST0178,Beth Martin,24,Female,Bengaluru,Tamil Nadu,P194,Mouse,Electronics,3,540,1620,84.34,Cash on Delivery,West
+ORD00926,2026-02-10,CUST0200,Derrick Pearson,58,Male,Chennai,Tamil Nadu,P524,Monitor,Electronics,1,16756,16756,3199.52,Debit Card,North
+ORD00927,2025-11-13,CUST0031,Eric Cisneros,24,Male,Mumbai,Maharashtra,P525,Keyboard,Electronics,3,34479,103437,12414.42,UPI,East
+ORD00928,2025-03-06,CUST0060,Logan Clarke,25,Female,Delhi,Karnataka,P827,Shirt,Clothing,1,18970,18970,4182.55,UPI,South
+ORD00929,2026-04-08,CUST0116,Brooke Schaefer,32,Male,Delhi,Tamil Nadu,P926,T-Shirt,Clothing,2,46812,93624,12427.24,Credit Card,South
+ORD00930,2025-04-12,CUST0100,Barbara Harris,36,Female,Chennai,Delhi,P636,Laptop,Electronics,1,13829,13829,2947.37,Credit Card,West
+ORD00931,2026-04-27,CUST0074,Raymond Harris,47,Male,Delhi,Delhi,P145,Sandals,Footwear,2,46213,92426,17698.14,Debit Card,West
+ORD00932,2025-04-22,CUST0030,Patrick Miller,48,Female,Hyderabad,Delhi,P415,Jeans,Clothing,4,37734,150936,7898.18,UPI,North
+ORD00933,2025-06-06,CUST0136,Brandon Mccall,52,Male,Mumbai,Karnataka,P405,Jeans,Clothing,3,38598,115794,10618.22,UPI,East
+ORD00934,2026-04-16,CUST0213,Maria Obrien,60,Male,Mumbai,Telangana,P131,Bottle,Home,3,48959,146877,31574.08,Debit Card,North
+ORD00935,2025-03-17,CUST0032,Kellie Ward,47,Male,Bengaluru,Delhi,P351,Bottle,Home,4,44274,177096,15077.3,UPI,East
+ORD00936,2024-07-04,CUST0200,Kyle Miller,26,Male,Mumbai,Telangana,P177,Lamp,Home,5,11514,57570,4502.58,Debit Card,West
+ORD00937,2026-03-05,CUST0073,John Jackson,52,Male,Delhi,Karnataka,P625,Jacket,Clothing,5,32417,162085,39483.12,Cash on Delivery,South
+ORD00938,2025-05-28,CUST0220,William Brooks,47,Female,Mumbai,Maharashtra,P241,Chair,Home,5,17511,87555,5242.63,UPI,East
+ORD00939,2024-12-12,CUST0233,Michael Gonzalez,29,Male,Bengaluru,Maharashtra,P426,Headphones,Electronics,4,18398,73592,16374.33,Cash on Delivery,West
+ORD00940,2026-02-15,CUST0235,Kayla Gibson,28,Female,Hyderabad,Maharashtra,P323,Shirt,Clothing,3,18875,56625,9164.12,Debit Card,East
+ORD00941,2024-07-18,CUST0068,Kelly Carey,23,Female,Hyderabad,Maharashtra,P562,Laptop,Electronics,3,17517,52551,2947.99,UPI,West
+ORD00942,2025-08-03,CUST0128,Randy Roth,31,Male,Chennai,Delhi,P815,Shirt,Clothing,1,15926,15926,3372.27,Cash on Delivery,South
+ORD00943,2025-08-07,CUST0012,Megan Matthews,64,Male,Bengaluru,Maharashtra,P397,Sneakers,Footwear,2,36638,73276,15430.77,Cash on Delivery,West
+ORD00944,2025-10-31,CUST0137,Cynthia Murray,37,Male,Hyderabad,Delhi,P628,Monitor,Electronics,2,24804,49608,9337.43,Debit Card,East
+ORD00945,2025-07-08,CUST0098,Joshua Schneider,65,Male,Bengaluru,Tamil Nadu,P331,Table,Home,2,33149,66298,12975.24,Debit Card,East
+ORD00946,2024-06-25,CUST0159,Lauren Wilson,58,Female,Chennai,Delhi,P589,Shoes,Footwear,5,42299,211495,46623.61,Debit Card,West
+ORD00947,2024-09-22,CUST0210,Michael Garcia,28,Male,Delhi,Telangana,P133,Shoes,Footwear,4,21003,84012,17152.06,Cash on Delivery,West
+ORD00948,2025-03-08,CUST0015,John Fields,65,Female,Chennai,Maharashtra,P163,Table,Home,4,14424,57696,3354.99,Cash on Delivery,East
+ORD00949,2026-05-07,CUST0151,Christina Newman,36,Male,Bengaluru,Maharashtra,P231,Shoes,Footwear,1,36489,36489,7604.56,Credit Card,South
+ORD00950,2025-06-24,CUST0183,Barry Ryan,18,Female,Bengaluru,Tamil Nadu,P366,Sneakers,Footwear,5,34047,170235,30682.48,UPI,West
+ORD00951,2026-05-29,CUST0199,Caitlin Fields,37,Female,Delhi,Telangana,P153,Shirt,Clothing,1,13782,13782,2830.17,Credit Card,North
+ORD00952,2025-02-04,CUST0176,Michelle Jackson,63,Female,Hyderabad,Telangana,P971,Shirt,Clothing,5,7992,39960,8920.23,Debit Card,West
+ORD00953,2026-01-22,CUST0143,Jared Rogers,31,Female,Mumbai,Karnataka,P605,Table,Home,2,46355,92710,21650.78,Cash on Delivery,South
+ORD00954,2024-11-14,CUST0210,Thomas Dickson,39,Male,Chennai,Tamil Nadu,P235,Chair,Home,3,37196,111588,27726.75,Credit Card,North
+ORD00955,2025-09-22,CUST0179,Mary Sanchez,41,Female,Delhi,Delhi,P784,Monitor,Electronics,5,2261,11305,1072.18,UPI,North
+ORD00956,2025-02-07,CUST0054,Monique Valenzuela,54,Female,Bengaluru,Karnataka,P158,Keyboard,Electronics,1,16213,16213,2027.25,Cash on Delivery,East
+ORD00957,2025-10-17,CUST0237,Dr. Derrick Herrera MD,49,Female,Hyderabad,Delhi,P181,Lamp,Home,2,13281,26562,6429.85,Debit Card,North
+ORD00958,2025-11-08,CUST0033,Jeremy Valdez,64,Female,Hyderabad,Telangana,P736,Mouse,Electronics,2,30137,60274,9604.75,Cash on Delivery,South
+ORD00959,2025-07-30,CUST0146,Paula Edwards,61,Male,Delhi,Delhi,P600,Monitor,Electronics,1,14533,14533,2359.52,Cash on Delivery,West
+ORD00960,2025-01-13,CUST0214,Brian Anderson,18,Male,Chennai,Maharashtra,P628,T-Shirt,Clothing,3,22660,67980,15222.44,Cash on Delivery,North
+ORD00961,2024-08-29,CUST0054,Ashley Coleman,32,Female,Bengaluru,Maharashtra,P758,Jeans,Clothing,5,10471,52355,10721.9,Cash on Delivery,North
+ORD00962,2024-08-05,CUST0107,Jonathan Huang,65,Male,Chennai,Karnataka,P626,Jeans,Clothing,2,44191,88382,13802.82,UPI,South
+ORD00963,2025-06-08,CUST0010,Lisa Miller,42,Male,Delhi,Karnataka,P510,Headphones,Electronics,1,3936,3936,420.57,UPI,East
+ORD00964,2025-06-17,CUST0159,Olivia Conway,18,Female,Chennai,Maharashtra,P111,Laptop,Electronics,4,48964,195856,17277.01,Cash on Delivery,South
+ORD00965,2024-11-20,CUST0170,Marc Wagner,59,Male,Mumbai,Karnataka,P833,Sneakers,Footwear,5,12263,61315,9530.04,Cash on Delivery,South
+ORD00966,2025-03-07,CUST0144,Laura Johns,55,Male,Hyderabad,Delhi,P129,Lamp,Home,2,49116,98232,14879.29,Debit Card,East
+ORD00967,2024-10-23,CUST0221,Richard Castro,54,Female,Hyderabad,Telangana,P464,Sandals,Footwear,1,39093,39093,7942.04,Debit Card,South
+ORD00968,2024-10-22,CUST0051,Jamie Garcia,48,Female,Bengaluru,Delhi,P285,Laptop,Electronics,5,39287,196435,43616.69,Debit Card,South
+ORD00969,2025-09-24,CUST0164,Patricia Mack,50,Male,Hyderabad,Tamil Nadu,P716,Chair,Home,3,46127,138381,22677.02,UPI,South
+ORD00970,2026-05-29,CUST0163,Christopher Collins,22,Female,Chennai,Delhi,P838,Sandals,Footwear,3,40698,122094,22229.56,Credit Card,West
+ORD00971,2024-10-28,CUST0026,Bianca Gibson,43,Female,Delhi,Tamil Nadu,P865,Sandals,Footwear,5,48962,244810,45685.12,Credit Card,North
+ORD00972,2025-10-27,CUST0205,Alexis Harrington,22,Male,Mumbai,Delhi,P850,Mouse,Electronics,2,10288,20576,4898.57,Credit Card,South
+ORD00973,2025-01-29,CUST0079,Mrs. Cynthia Scott,31,Male,Bengaluru,Karnataka,P298,Shoes,Footwear,2,36477,72954,6448.9,Cash on Delivery,North
+ORD00974,2026-01-13,CUST0232,Donald Banks,59,Female,Bengaluru,Telangana,P656,Sneakers,Footwear,1,14255,14255,2830.21,Cash on Delivery,South
+ORD00975,2026-02-17,CUST0033,Ellen Richardson,33,Female,Bengaluru,Delhi,P920,Keyboard,Electronics,3,28871,86613,13867.67,Cash on Delivery,South
+ORD00976,2025-07-15,CUST0010,Thomas Daniels,30,Female,Chennai,Tamil Nadu,P319,Headphones,Electronics,5,717,3585,423.61,Debit Card,East
+ORD00977,2024-08-25,CUST0224,Destiny Robinson,58,Female,Delhi,Tamil Nadu,P737,Mouse,Electronics,3,43793,131379,27154.13,Cash on Delivery,East
+ORD00978,2024-12-19,CUST0157,Travis Williams,44,Male,Hyderabad,Maharashtra,P683,Keyboard,Electronics,5,9023,45115,7697.26,Credit Card,East
+ORD00979,2025-07-02,CUST0209,Scott Davis,28,Male,Bengaluru,Telangana,P323,Jacket,Clothing,3,5629,16887,3125.13,Cash on Delivery,North
+ORD00980,2025-11-24,CUST0171,Sherry Johnson,21,Male,Hyderabad,Tamil Nadu,P935,Keyboard,Electronics,2,7016,14032,3222.56,Credit Card,West
+ORD00981,2026-05-25,CUST0123,Nicholas Powell,28,Female,Bengaluru,Delhi,P429,Monitor,Electronics,4,11047,44188,8564.9,Debit Card,North
+ORD00982,2026-02-16,CUST0232,Ryan Butler,63,Female,Delhi,Delhi,P993,Jeans,Clothing,5,4853,24265,2307.0,Debit Card,North
+ORD00983,2026-01-11,CUST0165,Robert Jackson,50,Female,Chennai,Karnataka,P507,Monitor,Electronics,3,49335,148005,28051.34,UPI,South
+ORD00984,2026-01-17,CUST0073,Julia Hawkins,40,Male,Bengaluru,Telangana,P259,Chair,Home,2,27584,55168,9475.21,UPI,East
+ORD00985,2026-03-19,CUST0219,Fred Brown DDS,62,Female,Mumbai,Karnataka,P694,Bottle,Home,3,14337,43011,8704.38,Debit Card,East
+ORD00986,2025-02-28,CUST0055,Melissa Thomas,48,Female,Chennai,Karnataka,P261,Jacket,Clothing,2,48569,97138,23220.78,Cash on Delivery,North
+ORD00987,2026-05-26,CUST0228,Larry Lee,39,Female,Mumbai,Telangana,P211,Sandals,Footwear,4,22575,90300,21992.34,Cash on Delivery,East
+ORD00988,2024-12-26,CUST0137,Kyle Foster,57,Male,Chennai,Maharashtra,P869,Mouse,Electronics,1,10323,10323,1265.2,UPI,East
+ORD00989,2024-09-09,CUST0215,Michael Ramsey,43,Female,Hyderabad,Telangana,P648,Sandals,Footwear,4,32436,129744,20810.15,Cash on Delivery,East
+ORD00990,2025-07-22,CUST0116,Dylan Bradley,42,Male,Delhi,Karnataka,P446,T-Shirt,Clothing,4,9676,38704,7363.33,Credit Card,East
+ORD00991,2025-08-01,CUST0163,Denise Ellis,63,Female,Bengaluru,Delhi,P877,Jacket,Clothing,1,41393,41393,8887.45,Cash on Delivery,South
+ORD00992,2026-01-12,CUST0100,Sarah Lyons,44,Male,Mumbai,Tamil Nadu,P805,Sneakers,Footwear,3,23069,69207,10459.9,Cash on Delivery,South
+ORD00993,2025-05-28,CUST0053,James Duncan,33,Male,Mumbai,Delhi,P975,Jacket,Clothing,1,37865,37865,4832.88,Cash on Delivery,South
+ORD00994,2026-06-14,CUST0050,Sara Elliott,61,Female,Mumbai,Maharashtra,P178,Table,Home,5,34575,172875,30049.21,Cash on Delivery,South
+ORD00995,2025-03-15,CUST0095,Christine Martin,64,Female,Chennai,Telangana,P481,Jeans,Clothing,4,16520,66080,8940.42,UPI,South
+ORD00996,2026-06-01,CUST0197,Robert Pierce,62,Female,Hyderabad,Karnataka,P789,Jeans,Clothing,2,17348,34696,7148.13,UPI,West
+ORD00997,2024-12-23,CUST0221,Carla Brown,31,Male,Delhi,Karnataka,P749,Sandals,Footwear,1,38727,38727,2124.94,Debit Card,East
+ORD00998,2026-03-07,CUST0232,John Walters,21,Male,Mumbai,Tamil Nadu,P288,Mouse,Electronics,5,35895,179475,26177.93,Debit Card,South
+ORD00999,2025-04-22,CUST0142,Katherine Ballard,18,Female,Bengaluru,Maharashtra,P702,Sandals,Footwear,2,21580,43160,7040.02,Cash on Delivery,West
+ORD01000,2025-05-10,CUST0171,John Moore,49,Female,Chennai,Telangana,P533,Keyboard,Electronics,4,18266,73064,5592.72,UPI,West
